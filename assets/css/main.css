@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Anchor targets land below the sticky header (69px mobile / 80px desktop). */
+  section[id] { scroll-margin-top: 72px; }
+  @media (min-width: 1024px) {
+    section[id] { scroll-margin-top: 80px; }
+  }
+}
+
+@layer components {
+  /* Inline SVG icon, sized by font-size like the original icon font. */
+  .icon {
+    display: inline-block; width: 1em; height: 1em; flex-shrink: 0;
+    vertical-align: middle;
+  }
+
+  /* Visually hidden honeypot field – keep out of view and away from assistive tech. */
+  .hp-field {
+    position: absolute !important; left: -10000px !important; top: auto;
+    width: 1px; height: 1px; overflow: hidden;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
