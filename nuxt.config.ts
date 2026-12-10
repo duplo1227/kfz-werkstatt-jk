@@ -3,35 +3,31 @@ export default defineNuxtConfig({
   compatibilityDate: '2025-01-01',
   devtools: { enabled: false },
 
-  modules: ['@nuxtjs/tailwindcss', '@nuxt/image'],
+  modules: ['@nuxt/image'],
 
   css: [
-    // Self-hosted fonts (no request to fonts.googleapis.com – GDPR)
-    '@fontsource/barlow-condensed/latin-600.css',
+    // Self-hosted fonts (no request to fonts.googleapis.com – GDPR):
+    // Barlow Condensed 700 for headings, Inter for body text.
     '@fontsource/barlow-condensed/latin-700.css',
     '@fontsource/inter/latin-400.css',
     '@fontsource/inter/latin-500.css',
-    '@fontsource/inter/latin-600.css',
-    '@fontsource/inter/latin-400-italic.css',
+    '@fontsource/inter/latin-700.css',
     '~/assets/css/main.css',
   ],
 
-  tailwindcss: {
-    cssPath: false, // Tailwind directives live in assets/css/main.css
-    viewer: false,
-  },
-
   image: {
-    format: ['avif', 'webp'],
+    quality: 75,
+    // Largest generated width = original demo photo width (no upscaling).
+    screens: { xs: 320, sm: 640, md: 768, lg: 1024, xl: 1280, xxl: 1536 },
   },
 
   app: {
     head: {
-      htmlAttrs: { lang: 'de', class: 'scroll-smooth motion-reduce:scroll-auto' },
+      htmlAttrs: { lang: 'de' },
       charset: 'utf-8',
       viewport: 'width=device-width, initial-scale=1',
       meta: [
-        { name: 'theme-color', content: '#1F2328' },
+        { name: 'theme-color', content: '#211f1e' },
         { name: 'format-detection', content: 'telephone=no' },
       ],
       link: [

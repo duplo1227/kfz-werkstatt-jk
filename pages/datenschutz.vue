@@ -67,7 +67,7 @@ useHead({ link: [{ rel: 'canonical', href: `${siteUrl}/datenschutz` }] })
 
     <h2>5. Schriftarten</h2>
     <p>
-      Die auf dieser Website verwendeten Schriftarten und Symbole sind lokal auf unserem Server gespeichert.
+      Die auf dieser Website verwendete Schriftart „Barlow Condensed“ sowie alle Bilder und Symbole sind lokal auf unserem Server gespeichert.
       Beim Seitenaufruf wird keine Verbindung zu Servern von Google oder anderen Drittanbietern hergestellt.
     </p>
 
@@ -79,7 +79,7 @@ useHead({ link: [{ rel: 'canonical', href: `${siteUrl}/datenschutz` }] })
 
     <h2>7. Links zu Google Maps</h2>
     <p>
-      Die Schaltflächen „Route planen“ und „Alle Bewertungen bei Google ansehen“ sind einfache Links. Erst wenn Sie darauf klicken,
+      Die Schaltfläche „Anfahrt planen“, die Kartengrafik und der Link „Alle Bewertungen bei Google ansehen“ sind einfache Links. Erst wenn Sie darauf klicken,
       wird Google Maps in einem neuen Tab geöffnet; ab dann gelten die Datenschutzbestimmungen von Google
       (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>).
     </p>

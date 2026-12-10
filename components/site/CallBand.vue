@@ -3,29 +3,34 @@ import { business } from '~/data/business'
 </script>
 
 <template>
-  <!-- Phone callout next to / above the contact form -->
-  <aside class="flex flex-col gap-3 p-5 lg:gap-6 lg:p-8 rounded-md bg-graphite text-on-graphite border border-outline-dark">
-    <div class="flex flex-col gap-2">
-      <span class="hidden lg:block font-label text-label-md text-safety-orange uppercase">Direkter Draht</span>
-      <h3 class="font-headline text-headline-md text-on-graphite">
-        Schneller geht's telefonisch
-      </h3>
-      <p class="hidden lg:block font-body text-body-md text-on-graphite-muted text-pretty">
-        Rufen Sie direkt in der Werkstatt an – so können wir offene Fragen und den passenden Termin sofort klären.
-      </p>
+  <!-- 9. CALL BAND -->
+  <section class="section-call" aria-labelledby="call-heading">
+    <div class="call-bg-wrap">
+      <!-- DEMO image – replace -->
+      <NuxtImg
+        src="/images/call-werkstatt.jpg"
+        alt=""
+        class="call-bg-img"
+        width="1440"
+        height="410"
+        sizes="xs:300vw sm:200vw md:150vw lg:100vw xl:100vw xxl:100vw"
+        format="webp"
+        loading="lazy"
+      />
     </div>
 
-    <a
-      :href="business.phoneHref"
-      class="inline-flex items-center justify-center gap-2 lg:gap-3 min-h-[48px] lg:min-h-[56px] w-full px-4 py-3 lg:px-6 lg:py-4 rounded-sm bg-safety-orange text-on-safety-orange hover:bg-safety-orange-hover hover:text-on-safety-orange-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange transition-colors duration-state-change ease-state-change"
-    >
-      <AppIcon name="call" class="text-[22px] lg:text-[24px]" />
-      <span class="font-title text-title-lg lg:font-headline lg:text-headline-md tabular-nums">{{ business.phoneDisplay }}</span>
-    </a>
+    <div class="container call-inner">
+      <div class="call-left">
+        <svg class="call-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+        </svg>
+        <h2 id="call-heading" class="call-heading">Schnell &amp; unkompliziert:<br>Rufen Sie uns direkt an</h2>
+      </div>
 
-    <div class="hidden lg:flex pt-4 border-t border-outline-dark flex-col gap-1">
-      <span class="font-label text-label-md text-on-graphite">Erreichbarkeit</span>
-      <span class="font-body text-body-md text-on-graphite-muted">Montag bis Samstag, 08:00 – 18:00 Uhr</span>
+      <div class="call-right">
+        <a :href="business.phoneHref" class="call-number">{{ business.phoneDisplay }}</a>
+        <p class="call-hours">Mo–Sa: 08:00–18:00 Uhr</p>
+      </div>
     </div>
-  </aside>
+  </section>
 </template>

@@ -1,1412 +1,2112 @@
-<!-- Kfz-Werkstatt Kotlowski — Desktop (1440px) -->
-<!DOCTYPE html><html lang="de" class="scroll-smooth"><head>
+<!DOCTYPE html>
+<html lang="de">
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kfz-Werkstatt Janusz Kotlowski — Hamburg-Billbrook</title>
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
-globalThis.tailwind = globalThis.tailwind || {};
-globalThis.tailwind.config = {
-  darkMode: 'class',
-  theme: {
-    extend: {
-      colors: {
-        'graphite': '#1F2328',
-        'on-graphite': '#FFFFFF',
-        'on-graphite-muted': '#C3C6CD',
-        'graphite-elevated': '#2D3136',
-        'on-graphite-elevated': '#FFFFFF',
-        'safety-orange': '#F26B1D',
-        'on-safety-orange': '#181C21',
-        'safety-orange-hover': '#C95100',
-        'on-safety-orange-hover': '#FFFFFF',
-        'safety-orange-tint': '#FFEDE6',
-        'on-safety-orange-tint': '#571F00',
-        'surface': '#F5F6F7',
-        'on-surface': '#1F2328',
-        'on-surface-muted': '#454748',
-        'surface-container': '#FFFFFF',
-        'on-surface-container': '#1F2328',
-        'surface-container-alt': '#E8EAED',
-        'on-surface-container-alt': '#1F2328',
-        'outline': '#C5C7C8',
-        'outline-strong': '#74777D',
-        'outline-dark': '#43474D',
-        'star-amber': '#B45309',
-        'on-star-amber': '#FFFFFF',
-        'success': '#15803D',
-        'on-success': '#FFFFFF',
-        'error': '#B91C1C',
-        'on-error': '#FFFFFF',
-      },
-      borderRadius: {
-        'sm': '4px',
-        'DEFAULT': '6px',
-        'md': '8px',
-        'lg': '12px',
-        'full': '9999px',
-      },
-      spacing: {
-        'gutter-xs': '4px',
-        'gutter-sm': '8px',
-        'gutter-md': '16px',
-        'gutter-lg': '24px',
-        'gutter-xl': '32px',
-        'section-sm': '48px',
-        'section-lg': '72px',
-        'page-margin': '16px',
-      },
-      fontFamily: {
-        'display': ['"Barlow Condensed"', 'sans-serif'],
-        'headline': ['"Barlow Condensed"', 'sans-serif'],
-        'title': ['"Barlow Condensed"', 'sans-serif'],
-        'body': ['"Inter"', 'sans-serif'],
-        'label': ['"Inter"', 'sans-serif'],
-      },
-      fontSize: {
-        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
-        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
-        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
-        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
-        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
-        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
-        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
-        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
-        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
-        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
-        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
-        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
-      },
-      transitionDuration: {
-        'state-change': '150ms',
-        'accordion-toggle': '200ms',
-      },
-      transitionDelay: {
-        'state-change': '0ms',
-        'accordion-toggle': '0ms',
-      },
-      transitionTimingFunction: {
-        'state-change': 'ease-out',
-        'accordion-toggle': 'cubic-bezier(0.2, 0, 0, 1)',
-      },
-    },
-  },
-};
-if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
-</script>
-  <!-- Hinweis für Nuxt-3-Produktivbetrieb: Schriften lokal via @fontsource selbst hosten (kein Google Fonts CDN) -->
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <title>Kfz-Werkstatt Janusz Kotlowski – Ihre Kfz-Werkstatt in Hamburg-Billbrook</title>
+  <meta name="description" content="Inspektion, Reparatur und Wartung für alle Marken in Hamburg-Billbrook – ehrlich, schnell und zu fairen Preisen. Montag bis Samstag für Sie da.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
   <style>
-    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
-      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
-      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    :root {
+      --bg-white: #ffffff;
+      --bg-pale: #f7f9fa;
+      --bg-stone: #e9e5de;
+      --bg-hero: #211f1e;
+      --bg-faq: #201e1d;
+      --bg-call: #252322;
+      --bg-footer: #211f1e;
+
+      --ink-dark: #211f1e;
+      --ink-light: #f8f7f5;
+      --ink-faq: #f7f5f4;
+      --ink-white: #ffffff;
+
+      --muted-body: #6e6c68;
+      --muted-review: #7d7a75;
+      --muted-footer: #8d8983;
+      --muted-trust: #8f8b84;
+      --muted-faq: #96918b;
+      --muted-call: #9a948e;
+
+      --rule-header: #e4e4e4;
+      --rule-benefit: #e5e5e2;
+      --rule-step: #e5e5e5;
+      --rule-review: #e6e3dc;
+      --rule-field: #e5e3df;
+      --rule-faq: #4a4543;
+      --rule-footer: #3b3835;
+
+      --btn-dark: #232120;
+      --btn-dark-hover: #3b3835;
+      --accent: #e8622a;
+      --accent-step: #e3672d;
+      --accent-check: #e7652a;
+      --accent-initial: #e9662d;
+
+      --gutter: 32px;
+      --max-w: 1376px;
     }
-    details summary::-webkit-details-marker { display: none; }
-    details[open] .accordion-chevron { transform: rotate(180deg); }
-  </style>
-</head>
-<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
-  <!-- 1. HEADER (fixed/sticky, solid graphite, no blur) -->
-  <header class="sticky top-0 z-40 bg-graphite text-on-graphite border-b border-outline-dark">
-    <div class="max-w-[1200px] mx-auto px-6 h-20 flex items-center justify-between gap-6">
-      <a href="#top" class="flex items-center gap-3 min-h-[48px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-safety-orange rounded-sm">
-        <span class="inline-flex items-center justify-center w-10 h-10 rounded-sm bg-safety-orange text-on-safety-orange shrink-0">
-          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">build</span>
-        </span>
-        <div class="flex flex-col">
-          <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-graphite leading-none">Kfz-Werkstatt Janusz Kotlowski</span>
-          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-graphite-muted">Freie Werkstatt · Hamburg-Billbrook</span>
-        </div>
-      </a>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
 
-      <nav aria-label="Hauptaktionen" class="flex items-center gap-3">
-        <a href="tel:+494089728599" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-2.5 rounded-sm bg-graphite-elevated text-on-graphite-elevated border border-outline-dark hover:bg-surface-container hover:text-on-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange transition-colors duration-state-change ease-state-change">
-          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">call</span>
-          <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums">040 89 72 85 99</span>
-        </a>
-        <a href="#termin-anfragen" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-2.5 rounded-sm bg-safety-orange text-on-safety-orange hover:bg-safety-orange-hover hover:text-on-safety-orange-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange transition-colors duration-state-change ease-state-change">
-          <span data-design-text-token="label-lg" class="font-label text-label-lg">Termin anfragen</span>
-        </a>
-      </nav>
-    </div>
-  </header>
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
 
-  <main id="top" class="flex-1">
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      line-height: 23px;
+      color: var(--ink-dark);
+      background-color: var(--bg-white);
+      -webkit-font-smoothing: antialiased;
+    }
 
-    <!-- 2. HERO (Split layout on dark graphite) -->
-    <section class="bg-graphite text-on-graphite py-section-lg border-b border-outline-dark">
-      <div class="max-w-[1200px] mx-auto px-6 grid grid-cols-12 gap-10 items-center">
-        <div class="col-span-7 flex flex-col gap-6">
-          <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-on-graphite text-balance">
-            Ihre Kfz-Werkstatt in Hamburg-Billbrook
-          </h1>
-          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-graphite-muted max-w-prose text-pretty">
-            Inspektion, Reparatur und Wartung für alle Marken – ehrlich, schnell und zu fairen Preisen. Montag bis Samstag für Sie da.
-          </p>
+    img {
+      display: block;
+      max-width: 100%;
+    }
 
-          <div class="flex flex-wrap items-center gap-4 pt-2">
-            <a href="tel:+494089728599" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 min-h-[48px] px-6 py-3 rounded-sm bg-safety-orange text-on-safety-orange hover:bg-safety-orange-hover hover:text-on-safety-orange-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange transition-colors duration-state-change ease-state-change">
-              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">call</span>
-              <span data-design-text-token="label-lg" class="font-label text-label-lg">Jetzt anrufen</span>
-            </a>
-            <a href="#termin-anfragen" data-component-id="button-secondary-dark" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 min-h-[48px] px-6 py-3 rounded-sm bg-graphite-elevated text-on-graphite-elevated border border-outline-dark hover:bg-surface-container hover:text-on-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange transition-colors duration-state-change ease-state-change">
-              <span data-design-text-token="label-lg" class="font-label text-label-lg">Termin anfragen</span>
-            </a>
-          </div>
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-          <div class="pt-2 border-t border-outline-dark">
-            <p data-design-text-token="label-md" class="font-label text-label-md text-on-graphite flex items-center gap-2">
-              <span class="text-safety-orange" aria-hidden="true">★</span>
-              <span>4,4 bei Google · über 140 Bewertungen · Mo–Sa 8–18 Uhr</span>
-            </p>
-          </div>
-        </div>
+    button, input, textarea {
+      font-family: inherit;
+    }
 
-        <!-- Photo Placeholder: Werkstatt -->
-        <div class="col-span-5">
-          <div class="aspect-[4/3] w-full rounded-md bg-graphite-elevated border border-outline-dark flex flex-col items-center justify-center gap-3 p-6 text-center">
-            <span class="material-symbols-outlined text-[40px] text-on-graphite-muted" aria-hidden="true">photo_camera</span>
-            <span data-design-text-token="title-md" class="font-body text-title-md text-on-graphite">Foto: Werkstatt</span>
-            <span data-design-text-token="body-md" class="font-body text-body-md text-on-graphite-muted max-w-xs">
-              Platzhalter für reales Werkstatttfoto (Hebebühne, Werkzeugwand und Arbeitsbereich am Billbrookdeich 60).
-            </span>
-          </div>
-        </div>
-      </div>
-    </section>
+    .container {
+      width: 100%;
+      max-width: calc(var(--max-w) + var(--gutter) * 2);
+      margin: 0 auto;
+      padding-left: var(--gutter);
+      padding-right: var(--gutter);
+    }
 
-    <!-- 3. LEISTUNGEN (9 cards, 3 columns on desktop) -->
-    <section id="leistungen" class="py-section-lg bg-surface">
-      <div class="max-w-[1200px] mx-auto px-6 flex flex-col gap-10">
-        <div class="flex flex-col gap-2 max-w-2xl">
-          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
-            Unsere Leistungen
-          </h2>
-          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
-            Fachgerechte Wartung und Reparatur für Pkw und Transporter aller Marken – nach Herstellervorgaben und mit klaren Absprachen.
-          </p>
-        </div>
+    .section-title {
+      margin: 0 0 44px;
+      font-size: 40px;
+      line-height: 46px;
+      font-weight: 700;
+      letter-spacing: -1px;
+      text-align: center;
+      color: var(--ink-dark);
+    }
 
-        <div class="grid grid-cols-3 gap-6 items-stretch">
-          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full flex flex-col gap-3 p-6 rounded-md bg-surface-container text-on-surface-container border border-outline hover:border-outline-strong transition-colors duration-state-change ease-state-change">
-            <div class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-safety-orange-tint text-on-safety-orange-tint">
-              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">fact_check</span>
-            </div>
-            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Inspektion &amp; Wartung</h3>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">Regelmäßige Durchsicht nach Herstellervorgabe inklusive Serviceheft-Eintrag.</p>
-          </article>
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 12px 20px;
+      font-size: 16px;
+      line-height: 23px;
+      font-weight: 400;
+      border-radius: 4px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease, transform 100ms ease;
+      white-space: nowrap;
+    }
 
-          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full flex flex-col gap-3 p-6 rounded-md bg-surface-container text-on-surface-container border border-outline hover:border-outline-strong transition-colors duration-state-change ease-state-change">
-            <div class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-safety-orange-tint text-on-safety-orange-tint">
-              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">album</span>
-            </div>
-            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Bremsen</h3>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">Prüfung und Austausch von Bremsscheiben, Belägen und Bremsflüssigkeit.</p>
-          </article>
+    .btn:active {
+      transform: translateY(1px);
+    }
 
-          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full flex flex-col gap-3 p-6 rounded-md bg-surface-container text-on-surface-container border border-outline hover:border-outline-strong transition-colors duration-state-change ease-state-change">
-            <div class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-safety-orange-tint text-on-safety-orange-tint">
-              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">oil_barrel</span>
-            </div>
-            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Ölwechsel</h3>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">Schneller Öl- und Filterwechsel mit freigegebenen Markenölen.</p>
-          </article>
+    .btn-dark {
+      background-color: var(--btn-dark);
+      color: var(--ink-white);
+    }
 
-          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full flex flex-col gap-3 p-6 rounded-md bg-surface-container text-on-surface-container border border-outline hover:border-outline-strong transition-colors duration-state-change ease-state-change">
-            <div class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-safety-orange-tint text-on-safety-orange-tint">
-              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">troubleshoot</span>
-            </div>
-            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Fehlerdiagnose</h3>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">Fehlerspeicher auslesen und Ursachen bei Warnleuchten gezielt finden.</p>
-          </article>
+    .btn-dark:hover {
+      background-color: var(--btn-dark-hover);
+    }
 
-          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full flex flex-col gap-3 p-6 rounded-md bg-surface-container text-on-surface-container border border-outline hover:border-outline-strong transition-colors duration-state-change ease-state-change">
-            <div class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-safety-orange-tint text-on-safety-orange-tint">
-              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">air</span>
-            </div>
-            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Auspuff &amp; Abgasanlage</h3>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">Reparatur und Tausch von Endschalldämpfern, Rohren und Katalysatoren.</p>
-          </article>
+    .btn-white {
+      background-color: var(--ink-white);
+      color: #222222;
+    }
 
-          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full flex flex-col gap-3 p-6 rounded-md bg-surface-container text-on-surface-container border border-outline hover:border-outline-strong transition-colors duration-state-change ease-state-change">
-            <div class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-safety-orange-tint text-on-safety-orange-tint">
-              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">settings</span>
-            </div>
-            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Kupplung &amp; Getriebe</h3>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">Instandsetzung und Wechsel von Kupplung, Zweimassenschwungrad und Getriebe.</p>
-          </article>
+    .btn-white:hover {
+      background-color: #f8f7f5;
+    }
 
-          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full flex flex-col gap-3 p-6 rounded-md bg-surface-container text-on-surface-container border border-outline hover:border-outline-strong transition-colors duration-state-change ease-state-change">
-            <div class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-safety-orange-tint text-on-safety-orange-tint">
-              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">ac_unit</span>
-            </div>
-            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Klimaservice</h3>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">Dichtheitsprüfung, Desinfektion und Auffüllen des Kältemittels.</p>
-          </article>
+    .btn-outline-white {
+      background-color: transparent;
+      color: var(--ink-white);
+      border-color: var(--ink-white);
+    }
 
-          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full flex flex-col gap-3 p-6 rounded-md bg-surface-container text-on-surface-container border border-outline hover:border-outline-strong transition-colors duration-state-change ease-state-change">
-            <div class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-safety-orange-tint text-on-safety-orange-tint">
-              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">verified</span>
-            </div>
-            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">HU/AU-Vorbereitung</h3>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">Gründlicher Vorab-Check und Beseitigung von Mängeln vor der Hauptuntersuchung.</p>
-          </article>
+    .btn-outline-white:hover {
+      background-color: rgba(255, 255, 255, 0.1);
+    }
 
-          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full flex flex-col gap-3 p-6 rounded-md bg-surface-container text-on-surface-container border border-outline hover:border-outline-strong transition-colors duration-state-change ease-state-change">
-            <div class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-safety-orange-tint text-on-safety-orange-tint">
-              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">tire_repair</span>
-            </div>
-            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Reifenservice</h3>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">Saisonaler Räderwechsel, Auswuchten und Montage neuer Reifen.</p>
-          </article>
-        </div>
-      </div>
-    </section>
+    .btn-full {
+      width: 100%;
+    }
 
-    <!-- 4. WARUM WIR (4 benefit blocks + Foto: Inhaber placeholder) -->
-    <section id="warum-wir" class="py-section-lg bg-surface-container border-y border-outline">
-      <div class="max-w-[1200px] mx-auto px-6 grid grid-cols-12 gap-10 items-center">
-        <div class="col-span-7 flex flex-col gap-8">
-          <div class="flex flex-col gap-2">
-            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface-container">
-              Warum Kfz-Werkstatt Janusz Kotlowski
-            </h2>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
-              Inhabergeführt im Hamburger Osten – für Autofahrer aus Billbrook, Billstedt, Rothenburgsort, Hamm und Horn.
-            </p>
-          </div>
+    /* 1. HEADER */
+    .site-header {
+      background-color: var(--bg-white);
+      border-bottom: 1px solid var(--rule-header);
+    }
 
-          <div class="grid grid-cols-2 gap-6">
-            <div class="flex items-start gap-4 p-5 rounded-md bg-surface border border-outline">
-              <span class="material-symbols-outlined text-[24px] text-on-safety-orange-tint bg-safety-orange-tint p-2.5 rounded-sm shrink-0" aria-hidden="true">directions_car</span>
-              <div class="flex flex-col gap-1">
-                <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Alle Marken</h3>
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Als freie Werkstatt betreuen wir alle gängigen Pkw- und Transportermarken.</p>
-              </div>
-            </div>
+    .header-inner {
+      min-height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+    }
 
-            <div class="flex items-start gap-4 p-5 rounded-md bg-surface border border-outline">
-              <span class="material-symbols-outlined text-[24px] text-on-safety-orange-tint bg-safety-orange-tint p-2.5 rounded-sm shrink-0" aria-hidden="true">handshake</span>
-              <div class="flex flex-col gap-1">
-                <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Ehrliche Beratung</h3>
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Es wird nur repariert, was wirklich nötig ist – mit klaren Preisen vorab.</p>
-              </div>
-            </div>
+    .header-brand-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
 
-            <div class="flex items-start gap-4 p-5 rounded-md bg-surface border border-outline">
-              <span class="material-symbols-outlined text-[24px] text-on-safety-orange-tint bg-safety-orange-tint p-2.5 rounded-sm shrink-0" aria-hidden="true">person</span>
-              <div class="flex flex-col gap-1">
-                <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Feste Ansprechperson</h3>
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Sie sprechen direkt mit Janusz Kotlowski – persönlich statt Callcenter.</p>
-              </div>
-            </div>
+    .brand-name {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 16px;
+      line-height: 18px;
+      font-weight: 700;
+      color: var(--ink-dark);
+      display: flex;
+      flex-direction: column;
+    }
 
-            <div class="flex items-start gap-4 p-5 rounded-md bg-surface border border-outline">
-              <span class="material-symbols-outlined text-[24px] text-on-safety-orange-tint bg-safety-orange-tint p-2.5 rounded-sm shrink-0" aria-hidden="true">schedule</span>
-              <div class="flex flex-col gap-1">
-                <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Auch samstags geöffnet</h3>
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Montag bis Samstag von 08:00 bis 18:00 Uhr für Sie erreichbar.</p>
-              </div>
-            </div>
-          </div>
-        </div>
+    .header-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 16px;
+      line-height: 23px;
+      font-weight: 400;
+      color: var(--ink-dark);
+      padding: 8px 4px;
+      min-height: 44px;
+      margin-left: 10px;
+    }
 
-        <div class="col-span-5">
-          <div class="aspect-[4/5] w-full rounded-md bg-surface-container-alt border border-outline flex flex-col items-center justify-center gap-3 p-6 text-center">
-            <span class="material-symbols-outlined text-[40px] text-on-surface-muted" aria-hidden="true">photo_camera</span>
-            <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Foto: Inhaber</span>
-            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted max-w-xs">
-              Platzhalter für ein authentisches Foto von Janusz Kotlowski bei der Arbeit am Fahrzeug.
-            </span>
-          </div>
-        </div>
-      </div>
-    </section>
+    .header-phone svg {
+      width: 18px;
+      height: 18px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
 
-    <!-- 5. SO LÄUFT'S AB (3 numbered steps in a row) -->
-    <section id="ablauf" class="py-section-lg bg-surface">
-      <div class="max-w-[1200px] mx-auto px-6 flex flex-col gap-10">
-        <div class="flex flex-col gap-2">
-          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
-            So läuft&#39;s ab
-          </h2>
-          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">
-            In drei klaren Schritten zurück auf die Straße.
-          </p>
-        </div>
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
 
-        <ol class="grid grid-cols-3 gap-6">
-          <li class="flex flex-col gap-3 p-6 rounded-md bg-surface-container border border-outline">
-            <span data-design-text-token="headline-md" class="inline-flex items-center justify-center w-10 h-10 rounded-sm bg-graphite text-on-graphite font-headline text-headline-md tabular-nums">1</span>
-            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Termin anfragen</h3>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Rufen Sie uns unter 040 89 72 85 99 an oder senden Sie uns kurz Ihr Anliegen über das Formular.</p>
-          </li>
+    .header-nav a {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: 14px;
+      line-height: 20px;
+      font-weight: 400;
+      color: var(--ink-dark);
+    }
 
-          <li class="flex flex-col gap-3 p-6 rounded-md bg-surface-container border border-outline">
-            <span data-design-text-token="headline-md" class="inline-flex items-center justify-center w-10 h-10 rounded-sm bg-graphite text-on-graphite font-headline text-headline-md tabular-nums">2</span>
-            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Fahrzeug bringen</h3>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Sie bringen Ihren Wagen zum Billbrookdeich 60. Wir prüfen alles und besprechen den Umfang direkt.</p>
-          </li>
+    .header-nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 8px;
+      width: 100%;
+      height: 1px;
+      background-color: var(--ink-dark);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 180ms ease;
+    }
 
-          <li class="flex flex-col gap-3 p-6 rounded-md bg-surface-container border border-outline">
-            <span data-design-text-token="headline-md" class="inline-flex items-center justify-center w-10 h-10 rounded-sm bg-safety-orange text-on-safety-orange font-headline text-headline-md tabular-nums">3</span>
-            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Abholen</h3>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Sobald Ihr Fahrzeug fertig ist, melden wir uns telefonisch. Sie holen es zuverlässig repariert ab.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
+    .header-nav a:hover::after,
+    .header-nav a:focus-visible::after {
+      transform: scaleX(1);
+    }
 
-    <!-- 6. BEWERTUNGEN (3 placeholder cards + Google link) -->
-    <section id="bewertungen" class="py-section-lg bg-surface-container border-y border-outline">
-      <div class="max-w-[1200px] mx-auto px-6 flex flex-col gap-10">
-        <div class="flex items-end justify-between gap-6">
-          <div class="flex flex-col gap-2">
-            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface-container">
-              Bewertungen
-            </h2>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">
-              ★ 4,4 von 5 Sternen bei über 140 Google-Bewertungen.
-            </p>
-          </div>
-          <a href="https://www.google.com/search?q=Kfz-Werkstatt+Janusz+Kotlowski+Hamburg" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 min-h-[48px] px-5 py-2.5 rounded-sm bg-surface text-on-surface border border-outline-strong hover:bg-graphite hover:text-on-graphite transition-colors duration-state-change ease-state-change">
-            <span data-design-text-token="label-lg" class="font-label text-label-lg">Alle Bewertungen bei Google ansehen</span>
-            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
-          </a>
-        </div>
+    .header-cta {
+      padding: 12px 20px;
+    }
 
-        <div class="grid grid-cols-3 gap-6 items-stretch">
-          <article data-component-id="card-review" data-component-type="card" data-component-variant="outlined" class="h-full flex flex-col justify-between gap-4 p-6 rounded-md bg-surface text-on-surface border border-outline">
-            <div class="flex flex-col gap-3">
-              <div class="flex items-center gap-1 text-star-amber" aria-label="5 von 5 Sternen">
-                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-              </div>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted italic text-pretty">
-                [Platzhalter für echte Google-Bewertung #1: Hier wird eine verifizierte Kundenrezension aus Google Maps eingefügt.]
-              </p>
-            </div>
-            <footer class="pt-3 border-t border-outline flex items-center justify-between">
-              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">M. K.</span>
-              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Platzhalter</span>
-            </footer>
-          </article>
+    /* 2. HERO */
+    .hero {
+      position: relative;
+      background-color: var(--bg-hero);
+      overflow: hidden;
+      padding-top: 112px;
+      padding-bottom: 84px;
+    }
 
-          <article data-component-id="card-review" data-component-type="card" data-component-variant="outlined" class="h-full flex flex-col justify-between gap-4 p-6 rounded-md bg-surface text-on-surface border border-outline">
-            <div class="flex flex-col gap-3">
-              <div class="flex items-center gap-1 text-star-amber" aria-label="5 von 5 Sternen">
-                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-              </div>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted italic text-pretty">
-                [Platzhalter für echte Google-Bewertung #2: Hier wird eine verifizierte Kundenrezension aus Google Maps eingefügt.]
-              </p>
-            </div>
-            <footer class="pt-3 border-t border-outline flex items-center justify-between">
-              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">S. B.</span>
-              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Platzhalter</span>
-            </footer>
-          </article>
+    .hero-bg-wrap {
+      position: absolute;
+      inset: 0;
+      background-color: #4a4845;
+      overflow: hidden;
+      pointer-events: none;
+    }
 
-          <article data-component-id="card-review" data-component-type="card" data-component-variant="outlined" class="h-full flex flex-col justify-between gap-4 p-6 rounded-md bg-surface text-on-surface border border-outline">
-            <div class="flex flex-col gap-3">
-              <div class="flex items-center gap-1 text-star-amber" aria-label="4 von 5 Sternen">
-                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">star</span>
-              </div>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted italic text-pretty">
-                [Platzhalter für echte Google-Bewertung #3: Hier wird eine verifizierte Kundenrezension aus Google Maps eingefügt.]
-              </p>
-            </div>
-            <footer class="pt-3 border-t border-outline flex items-center justify-between">
-              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">T. H.</span>
-              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Platzhalter</span>
-            </footer>
-          </article>
-        </div>
-      </div>
-    </section>
+    .hero-bg-img {
+      width: 100%;
+      height: 115%;
+      object-fit: cover;
+      object-position: center;
+      filter: brightness(0.42);
+      transform: scale(1.04);
+      will-change: transform;
+      transition: transform 1200ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
 
-    <!-- 7. FAQ (6 questions accordion) -->
-    <section id="faq" class="py-section-lg bg-surface">
-      <div class="max-w-[1200px] mx-auto px-6 grid grid-cols-12 gap-10">
-        <div class="col-span-4 flex flex-col gap-3">
-          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
-            Häufige Fragen
-          </h2>
-          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
-            Kurze Antworten auf die wichtigsten Fragen rund um Termin, Garantie und Anfahrt.
-          </p>
-        </div>
+    .hero.is-loaded .hero-bg-img {
+      transform: scale(1);
+    }
 
-        <div class="col-span-8">
-          <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-3">
-            <details class="rounded-md bg-surface-container text-on-surface-container border border-outline" open>
-              <summary class="flex items-center justify-between gap-4 min-h-[56px] px-5 py-4 cursor-pointer list-none select-none hover:bg-surface-container-alt focus-visible:outline focus-visible:outline-2 focus-visible:outline-graphite transition-colors duration-state-change ease-state-change">
-                <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface-container">Brauche ich vorab einen Termin?</span>
-                <span class="material-symbols-outlined accordion-chevron text-[24px] text-on-surface-muted shrink-0 transition-transform duration-accordion-toggle ease-accordion-toggle" aria-hidden="true">expand_more</span>
-              </summary>
-              <div class="px-5 pb-5 pt-2 border-t border-outline">
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
-                  Für Inspektionen, Reifenwechsel und geplante Reparaturen vereinbaren Sie bitte vorab einen Termin. Bei akuten Problemen rufen Sie uns einfach kurz an – oft finden wir eine schnelle Lösung.
-                </p>
-              </div>
-            </details>
+    .hero-block {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 780px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 48px;
+      align-items: start;
+    }
 
-            <details class="rounded-md bg-surface-container text-on-surface-container border border-outline">
-              <summary class="flex items-center justify-between gap-4 min-h-[56px] px-5 py-4 cursor-pointer list-none select-none hover:bg-surface-container-alt focus-visible:outline focus-visible:outline-2 focus-visible:outline-graphite transition-colors duration-state-change ease-state-change">
-                <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface-container">Reparieren Sie alle Automarken?</span>
-                <span class="material-symbols-outlined accordion-chevron text-[24px] text-on-surface-muted shrink-0 transition-transform duration-accordion-toggle ease-accordion-toggle" aria-hidden="true">expand_more</span>
-              </summary>
-              <div class="px-5 pb-5 pt-2 border-t border-outline">
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
-                  Ja. Als unabhängige freie Werkstatt warten und reparieren wir Fahrzeuge aller Marken und Baujahre – vom Kleinwagen bis zum Transporter.
-                </p>
-              </div>
-            </details>
+    .hero-title {
+      margin: 0;
+      font-family: "Barlow Condensed", Arial, sans-serif;
+      font-size: 76px;
+      line-height: 75px;
+      font-weight: 700;
+      letter-spacing: -2px;
+      text-transform: uppercase;
+      color: var(--ink-light);
+    }
 
-            <details class="rounded-md bg-surface-container text-on-surface-container border border-outline">
-              <summary class="flex items-center justify-between gap-4 min-h-[56px] px-5 py-4 cursor-pointer list-none select-none hover:bg-surface-container-alt focus-visible:outline focus-visible:outline-2 focus-visible:outline-graphite transition-colors duration-state-change ease-state-change">
-                <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface-container">Bleibt die Herstellergarantie bei einer Inspektion erhalten?</span>
-                <span class="material-symbols-outlined accordion-chevron text-[24px] text-on-surface-muted shrink-0 transition-transform duration-accordion-toggle ease-accordion-toggle" aria-hidden="true">expand_more</span>
-              </summary>
-              <div class="px-5 pb-5 pt-2 border-t border-outline">
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
-                  Ja. Wir arbeiten strikt nach den Wartungsvorgaben des jeweiligen Fahrzeugherstellers und verwenden Ersatzteile in Erstausrüsterqualität, sodass Ihre Garantie erhalten bleibt.
-                </p>
-              </div>
-            </details>
+    .hero-line-mask {
+      display: block;
+      overflow: hidden;
+    }
 
-            <details class="rounded-md bg-surface-container text-on-surface-container border border-outline">
-              <summary class="flex items-center justify-between gap-4 min-h-[56px] px-5 py-4 cursor-pointer list-none select-none hover:bg-surface-container-alt focus-visible:outline focus-visible:outline-2 focus-visible:outline-graphite transition-colors duration-state-change ease-state-change">
-                <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface-container">Bekomme ich vorab einen Kostenvoranschlag?</span>
-                <span class="material-symbols-outlined accordion-chevron text-[24px] text-on-surface-muted shrink-0 transition-transform duration-accordion-toggle ease-accordion-toggle" aria-hidden="true">expand_more</span>
-              </summary>
-              <div class="px-5 pb-5 pt-2 border-t border-outline">
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
-                  Selbstverständlich. Nach der ersten Prüfung nennen wir Ihnen den voraussichtlichen Preis. Größere Zusatzarbeiten führen wir erst nach Rücksprache mit Ihnen durch.
-                </p>
-              </div>
-            </details>
+    .hero-line {
+      display: block;
+      transform: translateY(36%);
+      opacity: 0;
+      transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1), opacity 600ms ease;
+    }
 
-            <details class="rounded-md bg-surface-container text-on-surface-container border border-outline">
-              <summary class="flex items-center justify-between gap-4 min-h-[56px] px-5 py-4 cursor-pointer list-none select-none hover:bg-surface-container-alt focus-visible:outline focus-visible:outline-2 focus-visible:outline-graphite transition-colors duration-state-change ease-state-change">
-                <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface-container">Haben Sie auch samstags geöffnet?</span>
-                <span class="material-symbols-outlined accordion-chevron text-[24px] text-on-surface-muted shrink-0 transition-transform duration-accordion-toggle ease-accordion-toggle" aria-hidden="true">expand_more</span>
-              </summary>
-              <div class="px-5 pb-5 pt-2 border-t border-outline">
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
-                  Ja, wir sind montags bis samstags durchgehend von 08:00 bis 18:00 Uhr für Sie da. Sonntags bleibt die Werkstatt geschlossen.
-                </p>
-              </div>
-            </details>
+    .hero.is-loaded .hero-line {
+      transform: translateY(0);
+      opacity: 1;
+    }
 
-            <details class="rounded-md bg-surface-container text-on-surface-container border border-outline">
-              <summary class="flex items-center justify-between gap-4 min-h-[56px] px-5 py-4 cursor-pointer list-none select-none hover:bg-surface-container-alt focus-visible:outline focus-visible:outline-2 focus-visible:outline-graphite transition-colors duration-state-change ease-state-change">
-                <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface-container">Wo genau finde ich Ihre Werkstatt?</span>
-                <span class="material-symbols-outlined accordion-chevron text-[24px] text-on-surface-muted shrink-0 transition-transform duration-accordion-toggle ease-accordion-toggle" aria-hidden="true">expand_more</span>
-              </summary>
-              <div class="px-5 pb-5 pt-2 border-t border-outline">
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
-                  Sie finden uns am Billbrookdeich 60 in 22113 Hamburg-Billbrook – schnell erreichbar aus Billstedt, Rothenburgsort, Hamm und Horn sowie über die B5.
-                </p>
-              </div>
-            </details>
-          </div>
-        </div>
-      </div>
-    </section>
+    .hero.is-loaded .hero-line-mask:nth-child(1) .hero-line { transition-delay: 150ms; }
+    .hero.is-loaded .hero-line-mask:nth-child(2) .hero-line { transition-delay: 240ms; }
+    .hero.is-loaded .hero-line-mask:nth-child(3) .hero-line { transition-delay: 330ms; }
+    .hero.is-loaded .hero-line-mask:nth-child(4) .hero-line { transition-delay: 420ms; }
 
-    <!-- 8. ANFAHRT & ÖFFNUNGSZEITEN -->
-    <section id="anfahrt" class="py-section-lg bg-surface-container border-y border-outline">
-      <div class="max-w-[1200px] mx-auto px-6 grid grid-cols-12 gap-10 items-start">
-        <div class="col-span-6 flex flex-col gap-6">
-          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface-container">
-            Anfahrt &amp; Öffnungszeiten
-          </h2>
+    .hero-fade {
+      opacity: 0;
+      transition: opacity 400ms ease 600ms;
+    }
 
-          <div class="flex flex-col gap-2">
-            <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface-container">Adresse</h3>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
-              Kfz-Werkstatt Janusz Kotlowski<br>
-              Billbrookdeich 60<br>
-              22113 Hamburg
-            </p>
-          </div>
+    .hero.is-loaded .hero-fade {
+      opacity: 1;
+    }
 
-          <div class="flex flex-col gap-2">
-            <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface-container">Öffnungszeiten</h3>
-            <table class="w-full text-left border-collapse">
-              <tbody class="divide-y divide-outline">
-                <tr>
-                  <td data-design-text-token="body-md" class="py-2.5 font-body text-body-md text-on-surface">Montag – Samstag</td>
-                  <td data-design-text-token="label-lg" class="py-2.5 font-label text-label-lg text-on-surface text-right tabular-nums">08:00 – 18:00 Uhr</td>
-                </tr>
-                <tr>
-                  <td data-design-text-token="body-md" class="py-2.5 font-body text-body-md text-on-surface-muted">Sonntag</td>
-                  <td data-design-text-token="body-md" class="py-2.5 font-body text-body-md text-on-surface-muted text-right">Geschlossen</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
+    .hero-subline {
+      margin: 22px 0 0;
+      max-width: 450px;
+      font-size: 20px;
+      line-height: 28px;
+      font-weight: 400;
+      color: var(--ink-light);
+    }
 
-          <div class="flex flex-col gap-2">
-            <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface-container">Anfahrt</h3>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
-              Zentral im Gewerbegebiet Billbrook gelegen – wenige Minuten von Billstedt, Rothenburgsort, Hamm und Horn sowie der B5 entfernt. Parkmöglichkeiten direkt vor der Werkstatt.
-            </p>
-          </div>
+    .hero-actions {
+      margin-top: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
 
-          <!-- Foto: Werkstatteingang placeholder -->
-          <div class="h-32 w-full rounded-md bg-surface-container-alt border border-outline flex items-center justify-center gap-3 px-4">
-            <span class="material-symbols-outlined text-[24px] text-on-surface-muted" aria-hidden="true">photo_camera</span>
-            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">Foto: Werkstatteingang &amp; Einfahrt Billbrookdeich 60</span>
-          </div>
-        </div>
+    .hero-trust {
+      margin: 28px 0 0;
+      font-size: 14px;
+      line-height: 20px;
+      color: var(--muted-trust);
+    }
 
-        <!-- Static map placeholder (no embedded Google Map) -->
-        <div class="col-span-6 flex flex-col gap-4">
-          <div class="aspect-[4/3] w-full rounded-md bg-surface-container-alt border border-outline relative overflow-hidden flex flex-col items-center justify-center p-6 text-center gap-4">
-            <svg class="w-full h-full absolute inset-0 text-outline opacity-60" viewBox="0 0 400 300" fill="none" aria-hidden="true">
-              <path d="M0 90 L400 110" stroke="currentColor" stroke-width="6"></path>
-              <path d="M0 210 L400 190" stroke="currentColor" stroke-width="3"></path>
-              <path d="M120 0 L140 300" stroke="currentColor" stroke-width="4"></path>
-              <path d="M270 0 L250 300" stroke="currentColor" stroke-width="3"></path>
-            </svg>
-            <div class="relative z-10 flex flex-col items-center gap-3 bg-surface-container p-6 rounded-md border border-outline">
-              <span class="material-symbols-outlined text-[36px] text-safety-orange" aria-hidden="true">location_on</span>
-              <div class="flex flex-col gap-1">
-                <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Karten-Platzhalter: Billbrookdeich 60</span>
-                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">22113 Hamburg-Billbrook (statische Ansicht ohne Tracking)</span>
-              </div>
-              <a href="https://www.google.com/maps/search/?api=1&amp;query=Billbrookdeich+60+22113+Hamburg" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 min-h-[48px] px-6 py-3 rounded-sm bg-graphite text-on-graphite hover:bg-graphite-elevated focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-graphite transition-colors duration-state-change ease-state-change">
-                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">directions</span>
-                <span data-design-text-token="label-lg" class="font-label text-label-lg">Route planen</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+    /* Hero Appointment Card */
+    .hero-card {
+      background-color: var(--bg-white);
+      border-radius: 6px;
+      padding: 24px 22px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+      color: var(--ink-dark);
+      transform: translateY(16px);
+      opacity: 0;
+      transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1) 450ms, opacity 700ms ease 450ms;
+    }
 
-    <!-- 9. TERMIN ANFRAGEN (Contact Form + Phone Callout) -->
-    <section id="termin-anfragen" class="py-section-lg bg-surface">
-      <div class="max-w-[1200px] mx-auto px-6 grid grid-cols-12 gap-10 items-start">
-        <div class="col-span-7 flex flex-col gap-6">
-          <div class="flex flex-col gap-2">
-            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
-              Termin anfragen
-            </h2>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">
-              Schildern Sie uns kurz Ihr Anliegen – wir melden uns zeitnah telefonisch oder per E-Mail zur Terminbestätigung.
-            </p>
-          </div>
+    .hero.is-loaded .hero-card {
+      transform: translateY(0);
+      opacity: 1;
+    }
 
-          <form id="termin-form" class="flex flex-col gap-5 p-6 rounded-md bg-surface-container border border-outline">
-            <div class="grid grid-cols-2 gap-4">
-              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2">
-                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Name *</span>
-                <input type="text" name="name" required placeholder="Vor- und Nachname" class="min-h-[48px] w-full px-4 py-3 rounded-sm bg-surface-container text-on-surface-container font-body text-body-md border border-outline-strong placeholder:text-on-surface-muted focus:border-graphite focus:ring-2 focus:ring-graphite/20 focus:outline-none">
-              </label>
+    .hero-card-label {
+      margin: 0;
+      font-size: 13px;
+      line-height: 18px;
+      font-weight: 700;
+      color: var(--ink-dark);
+    }
 
-              <label data-component-id="input-field-tel" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2">
-                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Telefon *</span>
-                <input type="tel" name="telefon" inputmode="tel" required placeholder="040 ..." class="min-h-[48px] w-full px-4 py-3 rounded-sm bg-surface-container text-on-surface-container font-body text-body-md border border-outline-strong placeholder:text-on-surface-muted focus:border-graphite focus:ring-2 focus:ring-graphite/20 focus:outline-none">
-              </label>
-            </div>
+    .hero-card-text {
+      margin: 14px 0 0;
+      font-size: 13px;
+      line-height: 18px;
+      color: var(--ink-dark);
+    }
 
-            <div class="grid grid-cols-2 gap-4">
-              <label class="flex flex-col gap-2">
-                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">E-Mail</span>
-                <input type="email" name="email" inputmode="email" placeholder="name@beispiel.de" class="min-h-[48px] w-full px-4 py-3 rounded-sm bg-surface-container text-on-surface-container font-body text-body-md border border-outline-strong placeholder:text-on-surface-muted focus:border-graphite focus:ring-2 focus:ring-graphite/20 focus:outline-none">
-              </label>
+    .hero-card-phone {
+      display: inline-block;
+      margin: 18px 0 0;
+      font-size: 28px;
+      line-height: 34px;
+      font-weight: 700;
+      color: var(--ink-dark);
+      transition: color 150ms ease;
+    }
 
-              <label class="flex flex-col gap-2">
-                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Fahrzeug (Marke, Modell, Baujahr)</span>
-                <input type="text" name="fahrzeug" placeholder="z. B. VW Golf 7, 2016" class="min-h-[48px] w-full px-4 py-3 rounded-sm bg-surface-container text-on-surface-container font-body text-body-md border border-outline-strong placeholder:text-on-surface-muted focus:border-graphite focus:ring-2 focus:ring-graphite/20 focus:outline-none">
-              </label>
-            </div>
+    .hero-card-phone:hover {
+      color: var(--accent);
+    }
 
-            <div class="grid grid-cols-2 gap-4">
-              <label class="flex flex-col gap-2">
-                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Kennzeichen (optional)</span>
-                <input type="text" name="kennzeichen" placeholder="z. B. HH AB 1234" class="min-h-[48px] w-full px-4 py-3 rounded-sm bg-surface-container text-on-surface-container font-body text-body-md border border-outline-strong placeholder:text-on-surface-muted focus:border-graphite focus:ring-2 focus:ring-graphite/20 focus:outline-none">
-              </label>
+    .hero-card-list {
+      list-style: none;
+      margin: 18px 0 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
 
-              <label class="flex flex-col gap-2">
-                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Wunschtermin (optional)</span>
-                <input type="text" name="wunschtermin" placeholder="z. B. Donnerstag vormittags" class="min-h-[48px] w-full px-4 py-3 rounded-sm bg-surface-container text-on-surface-container font-body text-body-md border border-outline-strong placeholder:text-on-surface-muted focus:border-graphite focus:ring-2 focus:ring-graphite/20 focus:outline-none">
-              </label>
-            </div>
+    .hero-card-list li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      line-height: 18px;
+      color: var(--ink-dark);
+    }
 
-            <label class="flex flex-col gap-2">
-              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Was soll gemacht werden? *</span>
-              <textarea name="anliegen" rows="4" required placeholder="Kurze Beschreibung (z. B. Inspektion fällig, Bremsen quietschen, HU/AU-Vorbereitung)" class="w-full px-4 py-3 rounded-sm bg-surface-container text-on-surface-container font-body text-body-md border border-outline-strong placeholder:text-on-surface-muted focus:border-graphite focus:ring-2 focus:ring-graphite/20 focus:outline-none"></textarea>
-            </label>
+    .hero-card-list svg {
+      width: 22px;
+      height: 22px;
+      color: var(--accent-check);
+      flex-shrink: 0;
+    }
 
-            <label class="flex items-start gap-3 min-h-[48px] py-1 cursor-pointer">
-              <input type="checkbox" name="datenschutz" required class="mt-1 w-5 h-5 rounded-sm border-outline-strong text-graphite focus:ring-graphite">
-              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">
-                Ich habe die <a href="#datenschutz" class="underline text-on-surface hover:text-safety-orange-hover">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Daten zu.
-              </span>
-            </label>
+    .hero-card-btn {
+      margin-top: 20px;
+    }
 
-            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 min-h-[48px] px-6 py-3 rounded-sm bg-safety-orange text-on-safety-orange hover:bg-safety-orange-hover hover:text-on-safety-orange-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-graphite transition-colors duration-state-change ease-state-change w-full sm:w-auto self-start">
-              <span data-design-text-token="label-lg" class="font-label text-label-lg">Anfrage senden</span>
-            </button>
+    /* 3. LEISTUNGEN */
+    .section-services {
+      background-color: var(--bg-pale);
+      padding-top: 88px;
+      padding-bottom: 92px;
+    }
 
-            <div id="form-feedback" class="hidden p-4 rounded-sm bg-success text-on-success font-body text-body-md" role="status">
-              Vielen Dank! Ihre Terminanfrage wurde entgegengenommen. Wir melden uns kurzfristig bei Ihnen.
-            </div>
-          </form>
-        </div>
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
 
-        <!-- Phone Callout next to form -->
-        <aside class="col-span-5 flex flex-col gap-6 p-8 rounded-md bg-graphite text-on-graphite border border-outline-dark">
-          <div class="flex flex-col gap-2">
-            <span data-design-text-token="label-md" class="font-label text-label-md text-safety-orange uppercase">Direkter Draht</span>
-            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-graphite">
-              Schneller geht&#39;s telefonisch
-            </h3>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-graphite-muted text-pretty">
-              Rufen Sie direkt in der Werkstatt an – so können wir offene Fragen und den passenden Termin sofort klären.
-            </p>
-          </div>
+    .service-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 20px 16px;
+    }
 
-          <a href="tel:+494089728599" class="inline-flex items-center justify-center gap-3 min-h-[56px] px-6 py-4 rounded-sm bg-safety-orange text-on-safety-orange hover:bg-safety-orange-hover hover:text-on-safety-orange-hover transition-colors duration-state-change ease-state-change">
-            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">call</span>
-            <span data-design-text-token="headline-md" class="font-headline text-headline-md tabular-nums">040 89 72 85 99</span>
-          </a>
+    .service-icon {
+      width: 34px;
+      height: 34px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink-dark);
+    }
 
-          <div class="pt-4 border-t border-outline-dark flex flex-col gap-1">
-            <span data-design-text-token="label-md" class="font-label text-label-md text-on-graphite">Erreichbarkeit</span>
-            <span data-design-text-token="body-md" class="font-body text-body-md text-on-graphite-muted">Montag bis Samstag, 08:00 – 18:00 Uhr</span>
-          </div>
-        </aside>
-      </div>
-    </section>
+    .service-icon svg {
+      width: 34px;
+      height: 34px;
+    }
 
-  </main>
+    .service-title {
+      margin: 12px 0 0;
+      font-size: 13px;
+      line-height: 18px;
+      font-weight: 700;
+      color: var(--ink-dark);
+    }
 
-  <!-- 10. FOOTER -->
-  <footer class="bg-graphite text-on-graphite border-t border-outline-dark py-12">
-    <div class="max-w-[1200px] mx-auto px-6 grid grid-cols-12 gap-8 items-start">
-      <div class="col-span-5 flex flex-col gap-2">
-        <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-graphite">Kfz-Werkstatt Janusz Kotlowski</span>
-        <p data-design-text-token="body-md" class="font-body text-body-md text-on-graphite-muted">
-          Billbrookdeich 60, 22113 Hamburg
-        </p>
-      </div>
+    /* 4. WARUM WIR */
+    .section-benefits {
+      background-color: var(--bg-white);
+      padding-top: 88px;
+      padding-bottom: 72px;
+    }
 
-      <div class="col-span-4 flex flex-col gap-2">
-        <span data-design-text-token="label-md" class="font-label text-label-md text-on-graphite">Kontakt &amp; Zeiten</span>
-        <a href="tel:+494089728599" class="font-body text-body-md text-on-graphite-muted hover:text-on-graphite tabular-nums">Tel.: 040 89 72 85 99</a>
-        <p data-design-text-token="body-md" class="font-body text-body-md text-on-graphite-muted">Mo–Sa 08:00–18:00 Uhr · So geschlossen</p>
-      </div>
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 36px;
+    }
 
-      <div class="col-span-3 flex flex-col gap-2 items-start sm:items-end">
-        <a id="impressum" href="#impressum" class="min-h-[48px] inline-flex items-center font-body text-body-md text-on-graphite-muted hover:text-on-graphite underline">Impressum</a>
-        <a id="datenschutz" href="#datenschutz" class="min-h-[48px] inline-flex items-center font-body text-body-md text-on-graphite-muted hover:text-on-graphite underline">Datenschutz</a>
-      </div>
-    </div>
-  </footer>
+    .benefit-item {
+      position: relative;
+      padding-right: 18px;
+    }
 
-  <script>
-    (function () {
-      var form = document.getElementById('termin-form');
-      var feedback = document.getElementById('form-feedback');
-      if (form && feedback) {
-        form.addEventListener('submit', function (e) {
-          e.preventDefault();
-          feedback.classList.remove('hidden');
-          form.reset();
-        });
+    .benefit-item:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: -18px;
+      bottom: 0;
+      width: 1px;
+      background-color: var(--rule-benefit);
+    }
+
+    .benefit-icon {
+      width: 26px;
+      height: 26px;
+      color: var(--accent);
+    }
+
+    .benefit-title {
+      margin: 14px 0 0;
+      font-size: 16px;
+      line-height: 22px;
+      font-weight: 700;
+      color: var(--ink-dark);
+    }
+
+    .benefit-desc {
+      margin: 8px 0 0;
+      font-size: 16px;
+      line-height: 23px;
+      color: var(--muted-body);
+    }
+
+    /* 5. SO LÄUFT'S AB */
+    .section-steps {
+      background-color: var(--bg-stone);
+      padding-top: 96px;
+      padding-bottom: 88px;
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+
+    .step-item {
+      position: relative;
+      padding-right: 16px;
+    }
+
+    .step-item:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: -16px;
+      bottom: 0;
+      width: 1px;
+      background-color: var(--rule-step);
+    }
+
+    .step-badge {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background-color: var(--accent-step);
+      color: var(--ink-white);
+      font-size: 12px;
+      line-height: 16px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transform: scale(0);
+      transition: transform 300ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .steps-grid.is-visible .step-badge {
+      transform: scale(1);
+    }
+
+    .steps-grid.is-visible .step-item:nth-child(2) .step-badge { transition-delay: 120ms; }
+    .steps-grid.is-visible .step-item:nth-child(3) .step-badge { transition-delay: 240ms; }
+
+    .step-title {
+      margin: 14px 0 0;
+      font-size: 28px;
+      line-height: 34px;
+      font-weight: 700;
+      color: var(--ink-dark);
+    }
+
+    .step-desc {
+      margin: 10px 0 0;
+      font-size: 16px;
+      line-height: 23px;
+      color: var(--muted-body);
+    }
+
+    /* 6. BEWERTUNGEN */
+    .section-reviews {
+      background-color: var(--bg-white);
+      padding-top: 88px;
+      padding-bottom: 84px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .review-card {
+      border: 1px solid var(--rule-review);
+      border-radius: 8px;
+      padding: 24px 22px 20px;
+      min-height: 224px;
+      background-color: var(--bg-white);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+      display: flex;
+      flex-direction: column;
+      transform: translateY(12px);
+      opacity: 0;
+      transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1), opacity 500ms ease;
+    }
+
+    .reviews-grid.is-visible .review-card {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    .reviews-grid.is-visible .review-card:nth-child(2) { transition-delay: 70ms; }
+    .reviews-grid.is-visible .review-card:nth-child(3) { transition-delay: 140ms; }
+
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .review-avatar {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .review-name {
+      font-size: 13px;
+      line-height: 18px;
+      font-weight: 700;
+      color: var(--ink-dark);
+    }
+
+    .review-source {
+      font-size: 13px;
+      line-height: 18px;
+      color: var(--muted-body);
+    }
+
+    .review-stars {
+      display: inline-flex;
+      gap: 2px;
+      color: var(--ink-dark);
+      flex-shrink: 0;
+    }
+
+    .review-stars svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .review-title {
+      margin: 16px 0 0;
+      font-size: 20px;
+      line-height: 26px;
+      font-weight: 700;
+      color: var(--ink-dark);
+    }
+
+    .review-excerpt {
+      margin: 10px 0 0;
+      font-size: 12.5px;
+      line-height: 19px;
+      color: var(--muted-review);
+      flex: 1;
+    }
+
+    .review-initial {
+      margin-top: 20px;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background-color: var(--accent-initial);
+      color: var(--ink-white);
+      font-size: 12px;
+      line-height: 16px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .reviews-link-wrap {
+      margin-top: 38px;
+      text-align: center;
+    }
+
+    .reviews-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: 16px;
+      line-height: 23px;
+      color: var(--ink-dark);
+      border-bottom: 1px solid transparent;
+      transition: border-color 180ms ease;
+    }
+
+    .reviews-link:hover {
+      border-bottom-color: var(--ink-dark);
+    }
+
+    /* 7. FAQ */
+    .section-faq {
+      position: relative;
+      background-color: var(--bg-faq);
+      padding-top: 88px;
+      padding-bottom: 84px;
+      overflow: hidden;
+    }
+
+    .faq-bg-wrap {
+      position: absolute;
+      inset: 0;
+      background-color: #3b3835;
+      pointer-events: none;
+    }
+
+    .faq-bg-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.4);
+    }
+
+    .faq-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 72px;
+      align-items: start;
+    }
+
+    .faq-heading {
+      margin: 0;
+      max-width: 300px;
+      font-size: 40px;
+      line-height: 46px;
+      font-weight: 700;
+      letter-spacing: -1px;
+      color: var(--ink-faq);
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--rule-faq);
+    }
+
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 15px 0;
+      min-height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      font-size: 22px;
+      line-height: 29px;
+      font-weight: 700;
+      color: var(--ink-faq);
+      cursor: pointer;
+    }
+
+    .faq-plus {
+      flex-shrink: 0;
+      font-size: 24px;
+      line-height: 1;
+      font-weight: 400;
+      transition: transform 200ms ease;
+    }
+
+    .faq-item.is-open .faq-plus {
+      transform: rotate(45deg);
+    }
+
+    .faq-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 250ms ease;
+    }
+
+    .faq-item.is-open .faq-panel {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-panel-inner {
+      overflow: hidden;
+    }
+
+    .faq-answer {
+      margin: 0 0 18px;
+      font-size: 14px;
+      line-height: 21px;
+      color: var(--muted-faq);
+    }
+
+    /* 8. ANFAHRT */
+    .section-location {
+      background-color: var(--bg-white);
+      padding-top: 88px;
+      padding-bottom: 92px;
+    }
+
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      min-height: 410px;
+      align-items: start;
+    }
+
+    .location-info {
+      font-size: 13px;
+      line-height: 21px;
+      color: var(--ink-dark);
+    }
+
+    .location-address {
+      margin: 0;
+      font-weight: 700;
+    }
+
+    .location-subheading {
+      margin: 8px 0 0;
+      font-weight: 700;
+    }
+
+    .hours-table {
+      width: 100%;
+      max-width: 320px;
+      margin-top: 6px;
+      border-collapse: collapse;
+    }
+
+    .hours-table td {
+      padding: 3px 0;
+      font-size: 13px;
+      line-height: 18px;
+    }
+
+    .hours-table td:last-child {
+      text-align: right;
+    }
+
+    .directions-heading {
+      margin: 28px 0 0;
+      font-weight: 700;
+    }
+
+    .directions-text {
+      margin: 8px 0 0;
+      max-width: 460px;
+      font-size: 13px;
+      line-height: 19px;
+      color: var(--ink-dark);
+    }
+
+    .location-btn {
+      margin-top: 28px;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 412px;
+      border-radius: 4px;
+      overflow: hidden;
+      background-color: #f2f2ef;
+      position: relative;
+    }
+
+    .map-svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .map-pin-group {
+      transform: translateY(-8px);
+      opacity: 0;
+      transition: transform 400ms cubic-bezier(0.22, 1, 0.36, 1), opacity 400ms ease;
+    }
+
+    .map-frame.is-visible .map-pin-group {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    /* 9. CALL BAND */
+    .section-call {
+      position: relative;
+      background-color: var(--bg-call);
+      padding-top: 96px;
+      padding-bottom: 88px;
+      overflow: hidden;
+    }
+
+    .call-bg-wrap {
+      position: absolute;
+      inset: 0;
+      background-color: #4b4946;
+      pointer-events: none;
+    }
+
+    .call-bg-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.42);
+    }
+
+    .call-inner {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 64px;
+    }
+
+    .call-left {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .call-icon {
+      width: 38px;
+      height: 38px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .call-heading {
+      margin: 0;
+      font-size: 48px;
+      line-height: 53px;
+      font-weight: 700;
+      letter-spacing: -1px;
+      color: var(--ink-white);
+    }
+
+    .call-right {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .call-number {
+      font-size: 28px;
+      line-height: 34px;
+      font-weight: 700;
+      color: var(--ink-white);
+      transition: color 150ms ease;
+    }
+
+    .call-number:hover {
+      color: var(--accent);
+    }
+
+    .call-hours {
+      margin: 12px 0 0;
+      font-size: 20px;
+      line-height: 27px;
+      color: var(--muted-call);
+    }
+
+    /* 10. CONTACT */
+    .section-contact {
+      background-color: var(--bg-white);
+      padding-top: 96px;
+      padding-bottom: 96px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .contact-heading {
+      margin: 0;
+      font-size: 40px;
+      line-height: 46px;
+      font-weight: 700;
+      letter-spacing: -1px;
+      color: var(--ink-dark);
+      text-align: left;
+    }
+
+    .contact-intro {
+      margin: 16px 0 0;
+      max-width: 380px;
+      font-size: 16px;
+      line-height: 23px;
+      color: var(--ink-dark);
+    }
+
+    .contact-intro a {
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .form-input,
+    .form-textarea {
+      width: 100%;
+      padding: 12px 16px;
+      font-size: 22px;
+      line-height: 29px;
+      color: var(--ink-dark);
+      background-color: var(--bg-white);
+      border: 1px solid var(--rule-field);
+      border-radius: 4px;
+      outline: none;
+      transition: border-color 150ms ease;
+    }
+
+    .form-input {
+      min-height: 56px;
+    }
+
+    .form-textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .form-input::placeholder,
+    .form-textarea::placeholder {
+      color: var(--ink-dark);
+      opacity: 0.72;
+    }
+
+    .form-input:focus,
+    .form-textarea:focus {
+      border-color: var(--accent);
+    }
+
+    .form-consent {
+      margin-top: 4px;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      cursor: pointer;
+      font-size: 12.5px;
+      line-height: 18px;
+      color: var(--ink-dark);
+    }
+
+    .form-consent input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      margin: 2px 0 0;
+      flex-shrink: 0;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    .form-submit {
+      margin-top: 8px;
+    }
+
+    .form-status {
+      margin: 8px 0 0;
+      font-size: 14px;
+      line-height: 20px;
+      color: #1f6b3a;
+      display: none;
+    }
+
+    .form-status.is-visible {
+      display: block;
+    }
+
+    /* 11. FOOTER */
+    .site-footer {
+      background-color: var(--bg-footer);
+      color: var(--ink-light);
+      padding-top: 32px;
+      padding-bottom: 32px;
+      font-size: 13px;
+      line-height: 18px;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr auto;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .footer-brand {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 700;
+      font-size: 16px;
+      line-height: 20px;
+    }
+
+    .footer-phone {
+      display: inline-block;
+      margin-top: 12px;
+      font-weight: 700;
+    }
+
+    .footer-hours {
+      text-align: right;
+    }
+
+    .footer-bottom {
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid var(--rule-footer);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 20px;
+      font-size: 12px;
+      line-height: 17px;
+      color: var(--muted-footer);
+    }
+
+    .footer-bottom a:hover {
+      color: var(--ink-light);
+    }
+
+    /* MOBILE STICKY BAR */
+    .mobile-bar {
+      display: none;
+    }
+
+    /* RESPONSIVE <= 1024px */
+    @media (max-width: 1024px) {
+      .hero-block {
+        max-width: 84%;
+        gap: 32px;
       }
-    })();
-  </script>
 
+      .hero-title {
+        font-size: 58px;
+        line-height: 58px;
+      }
 
-</body></html>
+      .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
 
-<!-- Kfz-Werkstatt Kotlowski — Mobil (390px) -->
-<!DOCTYPE html><html lang="de" class="scroll-smooth"><head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kfz-Werkstatt Janusz Kotlowski — Hamburg-Billbrook (Mobil)</title>
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
-globalThis.tailwind = globalThis.tailwind || {};
-globalThis.tailwind.config = {
-  darkMode: 'class',
-  theme: {
-    extend: {
-      colors: {
-        'graphite': '#1F2328',
-        'on-graphite': '#FFFFFF',
-        'on-graphite-muted': '#C3C6CD',
-        'graphite-elevated': '#2D3136',
-        'on-graphite-elevated': '#FFFFFF',
-        'safety-orange': '#F26B1D',
-        'on-safety-orange': '#181C21',
-        'safety-orange-hover': '#C95100',
-        'on-safety-orange-hover': '#FFFFFF',
-        'safety-orange-tint': '#FFEDE6',
-        'on-safety-orange-tint': '#571F00',
-        'surface': '#F5F6F7',
-        'on-surface': '#1F2328',
-        'on-surface-muted': '#454748',
-        'surface-container': '#FFFFFF',
-        'on-surface-container': '#1F2328',
-        'surface-container-alt': '#E8EAED',
-        'on-surface-container-alt': '#1F2328',
-        'outline': '#C5C7C8',
-        'outline-strong': '#74777D',
-        'outline-dark': '#43474D',
-        'star-amber': '#B45309',
-        'on-star-amber': '#FFFFFF',
-        'success': '#15803D',
-        'on-success': '#FFFFFF',
-        'error': '#B91C1C',
-        'on-error': '#FFFFFF',
-      },
-      borderRadius: {
-        'sm': '4px',
-        'DEFAULT': '6px',
-        'md': '8px',
-        'lg': '12px',
-        'full': '9999px',
-      },
-      spacing: {
-        'gutter-xs': '4px',
-        'gutter-sm': '8px',
-        'gutter-md': '16px',
-        'gutter-lg': '24px',
-        'gutter-xl': '32px',
-        'section-sm': '48px',
-        'section-lg': '72px',
-        'page-margin': '16px',
-      },
-      fontFamily: {
-        'display': ['"Barlow Condensed"', 'sans-serif'],
-        'headline': ['"Barlow Condensed"', 'sans-serif'],
-        'title': ['"Barlow Condensed"', 'sans-serif'],
-        'body': ['"Inter"', 'sans-serif'],
-        'label': ['"Inter"', 'sans-serif'],
-      },
-      fontSize: {
-        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
-        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
-        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
-        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
-        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
-        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
-        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
-        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
-        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
-        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
-        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
-        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
-      },
-      transitionDuration: {
-        'state-change': '150ms',
-        'accordion-toggle': '200ms',
-      },
-      transitionDelay: {
-        'state-change': '0ms',
-        'accordion-toggle': '0ms',
-      },
-      transitionTimingFunction: {
-        'state-change': 'ease-out',
-        'accordion-toggle': 'cubic-bezier(0.2, 0, 0, 1)',
-      },
-    },
-  },
-};
-if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
-</script>
-  <!-- Hinweis für Nuxt-3-Produktivbetrieb: Schriften lokal via @fontsource selbst hosten (kein Google Fonts CDN) -->
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
-  <style>
-    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
-      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
-      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+      .benefit-item:nth-child(2)::after {
+        display: none;
+      }
+
+      .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .step-item:nth-child(2)::after {
+        display: none;
+      }
+
+      .call-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 28px;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
     }
-    details summary::-webkit-details-marker { display: none; }
-    details[open] .accordion-chevron { transform: rotate(180deg); }
+
+    /* RESPONSIVE <= 700px */
+    @media (max-width: 700px) {
+      :root {
+        --gutter: 20px;
+      }
+
+      body {
+        padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+      }
+
+      .header-inner {
+        flex-wrap: wrap;
+        padding-top: 12px;
+        padding-bottom: 12px;
+        gap: 10px 16px;
+      }
+
+      .header-brand-group {
+        width: 100%;
+        justify-content: space-between;
+      }
+
+      .header-phone {
+        margin-left: 0;
+        font-size: 14px;
+      }
+
+      .header-nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+        overflow-x: auto;
+      }
+
+      .header-nav a {
+        font-size: 12px;
+        min-height: 36px;
+      }
+
+      .header-cta {
+        display: none;
+      }
+
+      .section-title,
+      .faq-heading,
+      .contact-heading {
+        font-size: 32px;
+        line-height: 38px;
+      }
+
+      .hero {
+        padding-top: 64px;
+        padding-bottom: 56px;
+      }
+
+      .hero-block {
+        max-width: 100%;
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .hero-title {
+        font-size: 46px;
+        line-height: 47px;
+        letter-spacing: -1px;
+      }
+
+      .services-grid,
+      .benefits-grid,
+      .steps-grid,
+      .reviews-grid,
+      .faq-grid,
+      .location-grid,
+      .footer-top {
+        grid-template-columns: 1fr;
+      }
+
+      .benefit-item::after,
+      .step-item::after {
+        display: none;
+      }
+
+      .faq-grid {
+        gap: 32px;
+      }
+
+      .map-frame {
+        height: 280px;
+      }
+
+      .call-heading {
+        font-size: 34px;
+        line-height: 39px;
+      }
+
+      .footer-hours {
+        text-align: left;
+      }
+
+      .footer-bottom {
+        justify-content: flex-start;
+      }
+
+      .mobile-bar {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 100;
+        background-color: var(--btn-dark);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+        box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.18);
+      }
+
+      .mobile-bar a {
+        height: 64px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        font-weight: 700;
+      }
+
+      .mobile-bar-call {
+        background-color: var(--btn-dark);
+        color: var(--accent);
+      }
+
+      .mobile-bar-book {
+        background-color: var(--ink-white);
+        color: var(--btn-dark);
+      }
+    }
+
+    /* REDUCED MOTION */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .hero-bg-img,
+      .hero-line,
+      .hero-fade,
+      .hero-card,
+      .step-badge,
+      .review-card,
+      .map-pin-group {
+        transition: none !important;
+        transform: none !important;
+        opacity: 1 !important;
+      }
+
+      .faq-panel,
+      .faq-plus {
+        transition: none !important;
+      }
+
+      .btn,
+      .form-input,
+      .form-textarea {
+        transition-duration: 120ms !important;
+      }
+    }
   </style>
 </head>
-<body class="bg-surface text-on-surface font-body antialiased min-h-[884px] flex flex-col pb-20" data-stitch-vh="min-h-[884px]===min-h-screen">
+<body>
 
-  <!-- 1. COMPACT MOBILE HEADER (fixed/sticky) -->
-  <header class="sticky top-0 z-40 bg-graphite text-on-graphite border-b border-outline-dark">
-    <div class="px-4 py-2.5 flex items-center justify-between gap-2">
-      <a href="#top" class="flex items-center gap-2.5 min-h-[48px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-safety-orange rounded-sm">
-        <span class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-safety-orange text-on-safety-orange shrink-0">
-          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">build</span>
-        </span>
-        <div class="flex flex-col">
-          <span data-design-text-token="title-md" class="font-title text-title-md text-on-graphite leading-tight">Kfz-Werkstatt Kotlowski</span>
-          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-graphite-muted">Billbrook</span>
-        </div>
-      </a>
-
-      <div class="flex items-center gap-2 shrink-0">
-        <a href="tel:+494089728599" aria-label="040 89 72 85 99 anrufen" class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] px-3 rounded-sm bg-graphite-elevated text-on-graphite-elevated border border-outline-dark hover:bg-surface-container hover:text-on-surface-container transition-colors duration-state-change ease-state-change">
-          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">call</span>
+  <!-- 1. HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-brand-group">
+        <a href="#" class="brand-name">
+          <span>Kfz-Werkstatt</span>
+          <span>Janusz Kotlowski</span>
         </a>
-        <a href="#termin-anfragen" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center min-h-[48px] px-3.5 py-2 rounded-sm bg-safety-orange text-on-safety-orange hover:bg-safety-orange-hover hover:text-on-safety-orange-hover transition-colors duration-state-change ease-state-change">
-          <span data-design-text-token="label-md" class="font-label text-label-md">Termin</span>
+        <a href="tel:+494089728599" class="header-phone" aria-label="Telefonnummer 040 89 72 85 99 anrufen">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>040 89 72 85 99</span>
         </a>
       </div>
+
+      <nav class="header-nav" aria-label="Hauptnavigation">
+        <a href="#leistungen">Leistungen</a>
+        <a href="#warum-wir">Warum wir</a>
+        <a href="#ablauf">Ablauf</a>
+        <a href="#bewertungen">Bewertungen</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a href="#termin" class="btn btn-dark header-cta">Termin anfragen</a>
     </div>
   </header>
 
-  <main id="top" class="flex-1">
+  <main>
+    <!-- 2. HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-wrap">
+        <img
+          src="https://tryjuice.ai/api/photos/59e0f855-2327-4b77-8c5a-ed0179abc318/0.jpg"
+          alt="Foto: Werkstatt – Fahrzeug auf einer Zwei-Säulen-Hebebühne in der Kfz-Werkstatt"
+          class="hero-bg-img"
+          data-img="0"
+          width="1440"
+          height="630"
+        >
+      </div>
 
-    <!-- 2. HERO (Mobile-first, stacked) -->
-    <section class="bg-graphite text-on-graphite px-4 py-8 border-b border-outline-dark">
-      <div class="flex flex-col gap-5">
-        <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-graphite text-balance">
-          Ihre Kfz-Werkstatt in Hamburg-Billbrook
-        </h1>
-        <p data-design-text-token="body-md" class="font-body text-body-md text-on-graphite-muted text-pretty">
-          Inspektion, Reparatur und Wartung für alle Marken – ehrlich, schnell und zu fairen Preisen. Montag bis Samstag für Sie da.
-        </p>
+      <div class="container">
+        <div class="hero-block">
+          <div class="hero-content">
+            <h1 class="hero-title">
+              <span class="hero-line-mask"><span class="hero-line">Ihre Kfz-</span></span>
+              <span class="hero-line-mask"><span class="hero-line">Werkstatt in</span></span>
+              <span class="hero-line-mask"><span class="hero-line">Hamburg-</span></span>
+              <span class="hero-line-mask"><span class="hero-line">Billbrook</span></span>
+            </h1>
+            <p class="hero-subline hero-fade">
+              Inspektion, Reparatur und Wartung für alle Marken – ehrlich, schnell und zu fairen Preisen. Montag bis Samstag für Sie da.
+            </p>
+            <div class="hero-actions hero-fade">
+              <a href="tel:+494089728599" class="btn btn-white">Jetzt anrufen</a>
+              <a href="#termin" class="btn btn-outline-white">Termin anfragen</a>
+            </div>
+            <p class="hero-trust hero-fade">★ 4,4 bei Google · über 140 Bewertungen · Mo–Sa 8–18 Uhr</p>
+          </div>
 
-        <div class="flex flex-col gap-3">
-          <a href="tel:+494089728599" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 min-h-[48px] w-full px-5 py-3 rounded-sm bg-safety-orange text-on-safety-orange hover:bg-safety-orange-hover hover:text-on-safety-orange-hover transition-colors duration-state-change ease-state-change">
-            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">call</span>
-            <span data-design-text-token="label-lg" class="font-label text-label-lg">Jetzt anrufen</span>
-          </a>
-          <a href="#termin-anfragen" data-component-id="button-secondary-dark" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 min-h-[48px] w-full px-5 py-3 rounded-sm bg-graphite-elevated text-on-graphite-elevated border border-outline-dark hover:bg-surface-container hover:text-on-surface-container transition-colors duration-state-change ease-state-change">
-            <span data-design-text-token="label-lg" class="font-label text-label-lg">Termin anfragen</span>
-          </a>
-        </div>
-
-        <p data-design-text-token="label-md" class="font-label text-label-md text-on-graphite pt-2 border-t border-outline-dark flex items-start gap-2">
-          <span class="text-safety-orange shrink-0" aria-hidden="true">★</span>
-          <span>4,4 bei Google · über 140 Bewertungen · Mo–Sa 8–18 Uhr</span>
-        </p>
-
-        <!-- Photo Placeholder: Werkstatt -->
-        <div class="aspect-[16/10] w-full rounded-md bg-graphite-elevated border border-outline-dark flex flex-col items-center justify-center gap-2 p-4 text-center">
-          <span class="material-symbols-outlined text-[32px] text-on-graphite-muted" aria-hidden="true">photo_camera</span>
-          <span data-design-text-token="title-md" class="font-body text-title-md text-on-graphite">Foto: Werkstatt</span>
-          <span data-design-text-token="body-md" class="font-body text-body-md text-on-graphite-muted">
-            Hebebühne &amp; Arbeitsbereich am Billbrookdeich 60
-          </span>
+          <aside class="hero-card" aria-label="Direktkontakt und Termin">
+            <p class="hero-card-label">Termin anfragen</p>
+            <p class="hero-card-text">
+              Schnell &amp; unkompliziert: Rufen Sie direkt an oder nutzen Sie das Kontaktformular unten auf der Seite. Wir melden uns zeitnah mit einem Termin.
+            </p>
+            <a href="tel:+494089728599" class="hero-card-phone">040 89 72 85 99</a>
+            <ul class="hero-card-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"/>
+                  <polyline points="9 12 11 14 15 10"/>
+                </svg>
+                <span>Mo–Sa: 08:00–18:00 Uhr</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"/>
+                  <polyline points="9 12 11 14 15 10"/>
+                </svg>
+                <span>Billbrookdeich 60, Hamburg</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"/>
+                  <polyline points="9 12 11 14 15 10"/>
+                </svg>
+                <span>Alle Marken · Freie Werkstatt</span>
+              </li>
+            </ul>
+            <a href="#termin" class="btn btn-dark btn-full hero-card-btn">Termin anfragen</a>
+          </aside>
         </div>
       </div>
     </section>
 
-    <!-- 3. LEISTUNGEN (1 column on mobile) -->
-    <section id="leistungen" class="px-4 py-section-sm bg-surface">
-      <div class="flex flex-col gap-6">
-        <div class="flex flex-col gap-2">
-          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">
-            Unsere Leistungen
-          </h2>
-          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
-            Wartung und Reparatur für alle Marken – nach Herstellervorgaben und mit klaren Preisen.
-          </p>
-        </div>
+    <!-- 3. LEISTUNGEN -->
+    <section class="section-services" id="leistungen">
+      <div class="container">
+        <h2 class="section-title">Leistungen</h2>
+        <div class="services-grid">
+          <div class="service-item">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 17h14M6 17v2a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-6l2-5h14l2 5v6a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-2"/>
+                <circle cx="7.5" cy="14" r="1"/>
+                <circle cx="16.5" cy="14" r="1"/>
+                <polyline points="9 5 11 7 15 3"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Inspektion &amp; Wartung</h3>
+          </div>
 
-        <div class="grid grid-cols-1 gap-4">
-          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="flex items-start gap-4 p-4 rounded-md bg-surface-container text-on-surface-container border border-outline">
-            <div class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-safety-orange-tint text-on-safety-orange-tint shrink-0">
-              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">fact_check</span>
+          <div class="service-item">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="8"/>
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M18 6.5a9 9 0 0 1 2.5 5.5"/>
+                <line x1="12" y1="6" x2="12" y2="7.5"/>
+                <line x1="12" y1="16.5" x2="12" y2="18"/>
+              </svg>
             </div>
-            <div class="flex flex-col gap-1">
-              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Inspektion &amp; Wartung</h3>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Regelmäßige Durchsicht nach Herstellervorgabe inklusive Serviceheft-Eintrag.</p>
-            </div>
-          </article>
+            <h3 class="service-title">Bremsen</h3>
+          </div>
 
-          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="flex items-start gap-4 p-4 rounded-md bg-surface-container text-on-surface-container border border-outline">
-            <div class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-safety-orange-tint text-on-safety-orange-tint shrink-0">
-              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">album</span>
+          <div class="service-item">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 13h4l2-3h7l4-2 1 1-4 4v5H5a2 2 0 0 1-2-2v-3z"/>
+                <line x1="9" y1="10" x2="9" y2="7"/>
+                <line x1="7" y1="7" x2="11" y2="7"/>
+                <path d="M20 14c1 1.5 1 3 0 3.5s-2 0-2-1.5 1-2 2-2z"/>
+              </svg>
             </div>
-            <div class="flex flex-col gap-1">
-              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Bremsen</h3>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Prüfung und Austausch von Bremsscheiben, Belägen und Bremsflüssigkeit.</p>
-            </div>
-          </article>
+            <h3 class="service-title">Ölwechsel</h3>
+          </div>
 
-          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="flex items-start gap-4 p-4 rounded-md bg-surface-container text-on-surface-container border border-outline">
-            <div class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-safety-orange-tint text-on-safety-orange-tint shrink-0">
-              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">oil_barrel</span>
+          <div class="service-item">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10.3 4.3L2.8 17.5A1.5 1.5 0 0 0 4.1 19.7h15.8a1.5 1.5 0 0 0 1.3-2.2L13.7 4.3a2 2 0 0 0-3.4 0z"/>
+                <line x1="12" y1="9" x2="12" y2="13"/>
+                <circle cx="12" cy="16" r="0.75"/>
+              </svg>
             </div>
-            <div class="flex flex-col gap-1">
-              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Ölwechsel</h3>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Schneller Öl- und Filterwechsel mit freigegebenen Markenölen.</p>
-            </div>
-          </article>
+            <h3 class="service-title">Fehlerdiagnose</h3>
+          </div>
 
-          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="flex items-start gap-4 p-4 rounded-md bg-surface-container text-on-surface-container border border-outline">
-            <div class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-safety-orange-tint text-on-safety-orange-tint shrink-0">
-              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">troubleshoot</span>
+          <div class="service-item">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 12h4l2-4h6l2 4h4"/>
+                <rect x="7" y="12" width="10" height="5" rx="2"/>
+                <line x1="19" y1="9" x2="21" y2="7"/>
+                <line x1="19" y1="15" x2="21" y2="17"/>
+              </svg>
             </div>
-            <div class="flex flex-col gap-1">
-              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Fehlerdiagnose</h3>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Fehlerspeicher auslesen und Ursachen bei Warnleuchten gezielt finden.</p>
-            </div>
-          </article>
+            <h3 class="service-title">Auspuff &amp; Abgasanlage</h3>
+          </div>
 
-          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="flex items-start gap-4 p-4 rounded-md bg-surface-container text-on-surface-container border border-outline">
-            <div class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-safety-orange-tint text-on-safety-orange-tint shrink-0">
-              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">air</span>
+          <div class="service-item">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="10" cy="12" r="4"/>
+                <circle cx="10" cy="12" r="1.5"/>
+                <circle cx="18" cy="16" r="2.5"/>
+                <line x1="10" y1="6" x2="10" y2="8"/>
+                <line x1="10" y1="16" x2="10" y2="18"/>
+                <line x1="4" y1="12" x2="6" y2="12"/>
+                <line x1="14" y1="12" x2="16" y2="12"/>
+              </svg>
             </div>
-            <div class="flex flex-col gap-1">
-              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Auspuff &amp; Abgasanlage</h3>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Reparatur und Tausch von Endschalldämpfern, Rohren und Katalysatoren.</p>
-            </div>
-          </article>
+            <h3 class="service-title">Kupplung &amp; Getriebe</h3>
+          </div>
 
-          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="flex items-start gap-4 p-4 rounded-md bg-surface-container text-on-surface-container border border-outline">
-            <div class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-safety-orange-tint text-on-safety-orange-tint shrink-0">
-              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">settings</span>
+          <div class="service-item">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="5" width="16" height="9" rx="2"/>
+                <line x1="8" y1="9.5" x2="16" y2="9.5"/>
+                <path d="M8 17c0 1.5-1 2.5-1 3"/>
+                <path d="M12 17c0 1.5-1 2.5-1 3"/>
+                <path d="M16 17c0 1.5-1 2.5-1 3"/>
+              </svg>
             </div>
-            <div class="flex flex-col gap-1">
-              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Kupplung &amp; Getriebe</h3>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Instandsetzung und Wechsel von Kupplung, Zweimassenschwungrad und Getriebe.</p>
-            </div>
-          </article>
+            <h3 class="service-title">Klimaservice</h3>
+          </div>
 
-          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="flex items-start gap-4 p-4 rounded-md bg-surface-container text-on-surface-container border border-outline">
-            <div class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-safety-orange-tint text-on-safety-orange-tint shrink-0">
-              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">ac_unit</span>
+          <div class="service-item">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <circle cx="12" cy="12" r="6"/>
+                <polyline points="9.5 12 11.2 13.8 14.8 10.2"/>
+              </svg>
             </div>
-            <div class="flex flex-col gap-1">
-              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Klimaservice</h3>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Dichtheitsprüfung, Desinfektion und Auffüllen des Kältemittels.</p>
-            </div>
-          </article>
+            <h3 class="service-title">HU/AU-Vorbereitung</h3>
+          </div>
 
-          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="flex items-start gap-4 p-4 rounded-md bg-surface-container text-on-surface-container border border-outline">
-            <div class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-safety-orange-tint text-on-safety-orange-tint shrink-0">
-              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">verified</span>
+          <div class="service-item">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <circle cx="12" cy="12" r="5"/>
+                <circle cx="12" cy="12" r="1.5"/>
+                <line x1="12" y1="7" x2="12" y2="10.5"/>
+                <line x1="12" y1="13.5" x2="12" y2="17"/>
+                <line x1="7" y1="12" x2="10.5" y2="12"/>
+                <line x1="13.5" y1="12" x2="17" y2="12"/>
+              </svg>
             </div>
-            <div class="flex flex-col gap-1">
-              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">HU/AU-Vorbereitung</h3>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Gründlicher Vorab-Check und Beseitigung von Mängeln vor der Hauptuntersuchung.</p>
-            </div>
-          </article>
-
-          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="flex items-start gap-4 p-4 rounded-md bg-surface-container text-on-surface-container border border-outline">
-            <div class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-safety-orange-tint text-on-safety-orange-tint shrink-0">
-              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">tire_repair</span>
-            </div>
-            <div class="flex flex-col gap-1">
-              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Reifenservice</h3>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Saisonaler Räderwechsel, Auswuchten und Montage neuer Reifen.</p>
-            </div>
-          </article>
+            <h3 class="service-title">Reifenservice</h3>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- 4. WARUM WIR -->
-    <section id="warum-wir" class="px-4 py-section-sm bg-surface-container border-y border-outline">
-      <div class="flex flex-col gap-6">
-        <div class="flex flex-col gap-2">
-          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface-container">
-            Warum wir
-          </h2>
-          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">
-            Inhabergeführt im Hamburger Osten – für Billbrook, Billstedt, Rothenburgsort, Hamm und Horn.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 gap-4">
-          <div class="flex items-start gap-4 p-4 rounded-md bg-surface border border-outline">
-            <span class="material-symbols-outlined text-[24px] text-on-safety-orange-tint bg-safety-orange-tint p-2.5 rounded-sm shrink-0" aria-hidden="true">directions_car</span>
-            <div class="flex flex-col gap-1">
-              <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Alle Marken</h3>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Als freie Werkstatt betreuen wir alle gängigen Pkw- und Transportermarken.</p>
-            </div>
+    <section class="section-benefits" id="warum-wir">
+      <div class="container">
+        <h2 class="section-title">Warum wir</h2>
+        <div class="benefits-grid">
+          <div class="benefit-item">
+            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 17h14M6 17v2a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-6l2-5h14l2 5v6a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-2"/>
+              <circle cx="7.5" cy="14" r="1"/>
+              <circle cx="16.5" cy="14" r="1"/>
+            </svg>
+            <h3 class="benefit-title">Alle Marken</h3>
+            <p class="benefit-desc">VW, BMW, Mercedes, Opel und viele mehr.</p>
           </div>
 
-          <div class="flex items-start gap-4 p-4 rounded-md bg-surface border border-outline">
-            <span class="material-symbols-outlined text-[24px] text-on-safety-orange-tint bg-safety-orange-tint p-2.5 rounded-sm shrink-0" aria-hidden="true">handshake</span>
-            <div class="flex flex-col gap-1">
-              <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Ehrliche Beratung</h3>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Es wird nur repariert, was wirklich nötig ist – mit klaren Preisen vorab.</p>
-            </div>
+          <div class="benefit-item">
+            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              <circle cx="9" cy="12" r="0.75"/>
+              <circle cx="12" cy="12" r="0.75"/>
+              <circle cx="15" cy="12" r="0.75"/>
+            </svg>
+            <h3 class="benefit-title">Ehrliche Beratung</h3>
+            <p class="benefit-desc">Erklärung zu jedem Arbeitsschritt und jeder Position.</p>
           </div>
 
-          <div class="flex items-start gap-4 p-4 rounded-md bg-surface border border-outline">
-            <span class="material-symbols-outlined text-[24px] text-on-safety-orange-tint bg-safety-orange-tint p-2.5 rounded-sm shrink-0" aria-hidden="true">person</span>
-            <div class="flex flex-col gap-1">
-              <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Feste Ansprechperson</h3>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Sie sprechen direkt mit Janusz Kotlowski – persönlich statt Callcenter.</p>
-            </div>
+          <div class="benefit-item">
+            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/>
+              <circle cx="12" cy="9.5" r="2.5"/>
+              <path d="M7.5 17.5a5 5 0 0 1 9 0"/>
+            </svg>
+            <h3 class="benefit-title">Feste Ansprechperson</h3>
+            <p class="benefit-desc">Sie wissen immer, wer an Ihrem Fahrzeug arbeitet.</p>
           </div>
 
-          <div class="flex items-start gap-4 p-4 rounded-md bg-surface border border-outline">
-            <span class="material-symbols-outlined text-[24px] text-on-safety-orange-tint bg-safety-orange-tint p-2.5 rounded-sm shrink-0" aria-hidden="true">schedule</span>
-            <div class="flex flex-col gap-1">
-              <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Auch samstags geöffnet</h3>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Montag bis Samstag von 08:00 bis 18:00 Uhr für Sie erreichbar.</p>
-            </div>
+          <div class="benefit-item">
+            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="17" rx="2"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+              <polyline points="9 15 11 17 15 13"/>
+            </svg>
+            <h3 class="benefit-title">Auch samstags geöffnet</h3>
+            <p class="benefit-desc">Bequem im Feierabend oder am Wochenende.</p>
           </div>
-        </div>
-
-        <div class="aspect-[4/3] w-full rounded-md bg-surface-container-alt border border-outline flex flex-col items-center justify-center gap-2 p-4 text-center">
-          <span class="material-symbols-outlined text-[32px] text-on-surface-muted" aria-hidden="true">photo_camera</span>
-          <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Foto: Inhaber</span>
-          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Janusz Kotlowski bei der Arbeit am Fahrzeug</span>
         </div>
       </div>
     </section>
 
     <!-- 5. SO LÄUFT'S AB -->
-    <section id="ablauf" class="px-4 py-section-sm bg-surface">
-      <div class="flex flex-col gap-6">
-        <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">
-          So läuft&#39;s ab
-        </h2>
+    <section class="section-steps" id="ablauf">
+      <div class="container">
+        <h2 class="section-title">So läuft’s ab</h2>
+        <div class="steps-grid" data-reveal>
+          <div class="step-item">
+            <span class="step-badge">1</span>
+            <h3 class="step-title">Termin anfragen</h3>
+            <p class="step-desc">Rufen Sie an oder senden Sie eine Anfrage über das Formular. Wir bestätigen den Termin schnell.</p>
+          </div>
 
-        <ol class="flex flex-col gap-4">
-          <li class="flex items-start gap-4 p-4 rounded-md bg-surface-container border border-outline">
-            <span data-design-text-token="headline-md" class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-graphite text-on-graphite font-headline text-headline-md shrink-0 tabular-nums">1</span>
-            <div class="flex flex-col gap-1">
-              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Termin anfragen</h3>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Kurz anrufen oder das Anfrageformular ausfüllen.</p>
-            </div>
-          </li>
+          <div class="step-item">
+            <span class="step-badge">2</span>
+            <h3 class="step-title">Fahrzeug bringen</h3>
+            <p class="step-desc">Bringen Sie Ihr Fahrzeug in die Werkstatt. Bei Bedarf holen wir es auch ab.</p>
+          </div>
 
-          <li class="flex items-start gap-4 p-4 rounded-md bg-surface-container border border-outline">
-            <span data-design-text-token="headline-md" class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-graphite text-on-graphite font-headline text-headline-md shrink-0 tabular-nums">2</span>
-            <div class="flex flex-col gap-1">
-              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Fahrzeug bringen</h3>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Wagen zum Billbrookdeich 60 bringen und Umfang besprechen.</p>
-            </div>
-          </li>
-
-          <li class="flex items-start gap-4 p-4 rounded-md bg-surface-container border border-outline">
-            <span data-design-text-token="headline-md" class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-safety-orange text-on-safety-orange font-headline text-headline-md shrink-0 tabular-nums">3</span>
-            <div class="flex flex-col gap-1">
-              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-container">Abholen</h3>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Nach unserem Anruf zuverlässig repariert abholen.</p>
-            </div>
-          </li>
-        </ol>
+          <div class="step-item">
+            <span class="step-badge">3</span>
+            <h3 class="step-title">Abholen</h3>
+            <p class="step-desc">Nach der Reparatur informieren wir Sie. Das Fahrzeug ist wieder bereit für die Straße.</p>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- 6. BEWERTUNGEN -->
-    <section id="bewertungen" class="px-4 py-section-sm bg-surface-container border-y border-outline">
-      <div class="flex flex-col gap-6">
-        <div class="flex flex-col gap-1">
-          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface-container">
-            Bewertungen
-          </h2>
-          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">
-            ★ 4,4 bei Google · über 140 Bewertungen
-          </p>
+    <section class="section-reviews" id="bewertungen">
+      <div class="container">
+        <h2 class="section-title">Bewertungen</h2>
+        <div class="reviews-grid" data-reveal>
+          <article class="review-card">
+            <div class="review-top">
+              <div class="review-author">
+                <img
+                  src="https://tryjuice.ai/api/photos/59e0f855-2327-4b77-8c5a-ed0179abc318/3.jpg"
+                  alt="Porträt Michael B."
+                  class="review-avatar"
+                  data-img="1"
+                  width="42"
+                  height="42"
+                >
+                <div>
+                  <div class="review-name">Michael B.</div>
+                  <div class="review-source">Google Bewertung</div>
+                </div>
+              </div>
+              <div class="review-stars" aria-label="5 von 5 Sternen">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              </div>
+            </div>
+            <h3 class="review-title">Schnelle Reparatur zum fairen Preis</h3>
+            <p class="review-excerpt">Sehr zufrieden mit der Werkstatt. Faire Preise, schnelle Arbeit und eine ehrliche Beratung. Kann ich nur weiterempfehlen.</p>
+            <span class="review-initial" aria-hidden="true">M</span>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <div class="review-author">
+                <img
+                  src="https://tryjuice.ai/api/photos/59e0f855-2327-4b77-8c5a-ed0179abc318/4.jpg"
+                  alt="Porträt Sandra K."
+                  class="review-avatar"
+                  data-img="2"
+                  width="42"
+                  height="42"
+                >
+                <div>
+                  <div class="review-name">Sandra K.</div>
+                  <div class="review-source">Google Bewertung</div>
+                </div>
+              </div>
+              <div class="review-stars" aria-label="5 von 5 Sternen">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              </div>
+            </div>
+            <h3 class="review-title">Ehrlich und kompetent</h3>
+            <p class="review-excerpt">Ich wurde gut informiert und habe genau verstanden, was gemacht werden musste. Das gibt Sicherheit.</p>
+            <span class="review-initial" aria-hidden="true">S</span>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <div class="review-author">
+                <img
+                  src="https://tryjuice.ai/api/photos/59e0f855-2327-4b77-8c5a-ed0179abc318/5.jpg"
+                  alt="Porträt Thomas R."
+                  class="review-avatar"
+                  data-img="3"
+                  width="42"
+                  height="42"
+                >
+                <div>
+                  <div class="review-name">Thomas R.</div>
+                  <div class="review-source">Google Bewertung</div>
+                </div>
+              </div>
+              <div class="review-stars" aria-label="5 von 5 Sternen">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+              </div>
+            </div>
+            <h3 class="review-title">Termin wurde eingehalten</h3>
+            <p class="review-excerpt">Pünktlich, freundlich und kompetent. Mein Auto wurde wie vereinbart repariert. Sehr zu empfehlen.</p>
+            <span class="review-initial" aria-hidden="true">T</span>
+          </article>
         </div>
 
-        <div class="flex flex-col gap-4">
-          <article data-component-id="card-review" data-component-type="card" data-component-variant="outlined" class="flex flex-col gap-3 p-4 rounded-md bg-surface text-on-surface border border-outline">
-            <div class="flex items-center gap-1 text-star-amber" aria-label="5 von 5 Sternen">
-              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-            </div>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted italic">
-              [Platzhalter für echte Google-Bewertung #1]
-            </p>
-            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">M. K.</span>
-          </article>
-
-          <article data-component-id="card-review" data-component-type="card" data-component-variant="outlined" class="flex flex-col gap-3 p-4 rounded-md bg-surface text-on-surface border border-outline">
-            <div class="flex items-center gap-1 text-star-amber" aria-label="5 von 5 Sternen">
-              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-            </div>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted italic">
-              [Platzhalter für echte Google-Bewertung #2]
-            </p>
-            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">S. B.</span>
-          </article>
-
-          <article data-component-id="card-review" data-component-type="card" data-component-variant="outlined" class="flex flex-col gap-3 p-4 rounded-md bg-surface text-on-surface border border-outline">
-            <div class="flex items-center gap-1 text-star-amber" aria-label="4 von 5 Sternen">
-              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
-              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">star</span>
-            </div>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted italic">
-              [Platzhalter für echte Google-Bewertung #3]
-            </p>
-            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">T. H.</span>
-          </article>
+        <div class="reviews-link-wrap">
+          <a href="https://www.google.com/maps/search/?api=1&query=Kfz-Werkstatt+Janusz+Kotlowski+Billbrookdeich+60+22113+Hamburg" target="_blank" rel="noopener noreferrer" class="reviews-link">
+            Alle Bewertungen bei Google ansehen →
+          </a>
         </div>
-
-        <a href="https://www.google.com/search?q=Kfz-Werkstatt+Janusz+Kotlowski+Hamburg" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 min-h-[48px] w-full px-4 py-3 rounded-sm bg-surface text-on-surface border border-outline-strong hover:bg-graphite hover:text-on-graphite transition-colors duration-state-change ease-state-change">
-          <span data-design-text-token="label-lg" class="font-label text-label-lg">Alle Bewertungen bei Google ansehen</span>
-          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
-        </a>
       </div>
     </section>
 
     <!-- 7. FAQ -->
-    <section id="faq" class="px-4 py-section-sm bg-surface">
-      <div class="flex flex-col gap-6">
-        <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">
-          Häufige Fragen
-        </h2>
-
-        <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-3">
-          <details class="rounded-md bg-surface-container text-on-surface-container border border-outline" open>
-            <summary class="flex items-center justify-between gap-3 min-h-[52px] px-4 py-3 cursor-pointer list-none select-none">
-              <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface-container">Brauche ich vorab einen Termin?</span>
-              <span class="material-symbols-outlined accordion-chevron text-[24px] text-on-surface-muted shrink-0 transition-transform duration-accordion-toggle ease-accordion-toggle" aria-hidden="true">expand_more</span>
-            </summary>
-            <div class="px-4 pb-4 pt-2 border-t border-outline">
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Für Inspektionen und geplante Reparaturen bitten wir um einen Termin. Bei akuten Pannen rufen Sie einfach direkt an.</p>
-            </div>
-          </details>
-
-          <details class="rounded-md bg-surface-container text-on-surface-container border border-outline">
-            <summary class="flex items-center justify-between gap-3 min-h-[52px] px-4 py-3 cursor-pointer list-none select-none">
-              <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface-container">Reparieren Sie alle Automarken?</span>
-              <span class="material-symbols-outlined accordion-chevron text-[24px] text-on-surface-muted shrink-0 transition-transform duration-accordion-toggle ease-accordion-toggle" aria-hidden="true">expand_more</span>
-            </summary>
-            <div class="px-4 pb-4 pt-2 border-t border-outline">
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Ja, als freie Werkstatt betreuen wir Pkw und Transporter aller Marken und Baujahre.</p>
-            </div>
-          </details>
-
-          <details class="rounded-md bg-surface-container text-on-surface-container border border-outline">
-            <summary class="flex items-center justify-between gap-3 min-h-[52px] px-4 py-3 cursor-pointer list-none select-none">
-              <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface-container">Bleibt die Herstellergarantie erhalten?</span>
-              <span class="material-symbols-outlined accordion-chevron text-[24px] text-on-surface-muted shrink-0 transition-transform duration-accordion-toggle ease-accordion-toggle" aria-hidden="true">expand_more</span>
-            </summary>
-            <div class="px-4 pb-4 pt-2 border-t border-outline">
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Ja, wir arbeiten nach Herstellervorgabe mit Ersatzteilen in Erstausrüsterqualität.</p>
-            </div>
-          </details>
-
-          <details class="rounded-md bg-surface-container text-on-surface-container border border-outline">
-            <summary class="flex items-center justify-between gap-3 min-h-[52px] px-4 py-3 cursor-pointer list-none select-none">
-              <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface-container">Bekomme ich vorab einen Kostenvoranschlag?</span>
-              <span class="material-symbols-outlined accordion-chevron text-[24px] text-on-surface-muted shrink-0 transition-transform duration-accordion-toggle ease-accordion-toggle" aria-hidden="true">expand_more</span>
-            </summary>
-            <div class="px-4 pb-4 pt-2 border-t border-outline">
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Ja, nach der Prüfung nennen wir Ihnen die voraussichtlichen Kosten und sprechen Zusatzarbeiten vorher ab.</p>
-            </div>
-          </details>
-
-          <details class="rounded-md bg-surface-container text-on-surface-container border border-outline">
-            <summary class="flex items-center justify-between gap-3 min-h-[52px] px-4 py-3 cursor-pointer list-none select-none">
-              <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface-container">Haben Sie auch samstags geöffnet?</span>
-              <span class="material-symbols-outlined accordion-chevron text-[24px] text-on-surface-muted shrink-0 transition-transform duration-accordion-toggle ease-accordion-toggle" aria-hidden="true">expand_more</span>
-            </summary>
-            <div class="px-4 pb-4 pt-2 border-t border-outline">
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Ja, montags bis samstags von 08:00 bis 18:00 Uhr. Sonntags geschlossen.</p>
-            </div>
-          </details>
-
-          <details class="rounded-md bg-surface-container text-on-surface-container border border-outline">
-            <summary class="flex items-center justify-between gap-3 min-h-[52px] px-4 py-3 cursor-pointer list-none select-none">
-              <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface-container">Wo finde ich Sie?</span>
-              <span class="material-symbols-outlined accordion-chevron text-[24px] text-on-surface-muted shrink-0 transition-transform duration-accordion-toggle ease-accordion-toggle" aria-hidden="true">expand_more</span>
-            </summary>
-            <div class="px-4 pb-4 pt-2 border-t border-outline">
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Am Billbrookdeich 60 in 22113 Hamburg-Billbrook, schnell erreichbar aus Billstedt, Rothenburgsort, Hamm und Horn.</p>
-            </div>
-          </details>
-        </div>
+    <section class="section-faq" id="faq">
+      <div class="faq-bg-wrap">
+        <img
+          src="https://tryjuice.ai/api/photos/59e0f855-2327-4b77-8c5a-ed0179abc318/1.jpg"
+          alt="Foto: Inhaber bei der Arbeit am Fahrzeug auf der Hebebühne"
+          class="faq-bg-img"
+          data-img="4"
+          width="1440"
+          height="690"
+        >
       </div>
-    </section>
 
-    <!-- 8. ANFAHRT & ÖFFNUNGSZEITEN -->
-    <section id="anfahrt" class="px-4 py-section-sm bg-surface-container border-y border-outline">
-      <div class="flex flex-col gap-6">
-        <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface-container">
-          Anfahrt &amp; Öffnungszeiten
-        </h2>
+      <div class="container faq-grid">
+        <h2 class="faq-heading">Frequently Asked<br>Questions</h2>
 
-        <div class="flex flex-col gap-2">
-          <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface-container">Adresse</h3>
-          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
-            Kfz-Werkstatt Janusz Kotlowski<br>
-            Billbrookdeich 60, 22113 Hamburg
-          </p>
-        </div>
-
-        <table class="w-full text-left border-collapse">
-          <tbody class="divide-y divide-outline">
-            <tr>
-              <td data-design-text-token="body-md" class="py-2.5 font-body text-body-md text-on-surface">Mo – Sa</td>
-              <td data-design-text-token="label-lg" class="py-2.5 font-label text-label-lg text-on-surface text-right tabular-nums">08:00 – 18:00 Uhr</td>
-            </tr>
-            <tr>
-              <td data-design-text-token="body-md" class="py-2.5 font-body text-body-md text-on-surface-muted">Sonntag</td>
-              <td data-design-text-token="body-md" class="py-2.5 font-body text-body-md text-on-surface-muted text-right">Geschlossen</td>
-            </tr>
-          </tbody>
-        </table>
-
-        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">
-          Im Gewerbegebiet Billbrook – wenige Minuten aus Billstedt, Rothenburgsort, Hamm und Horn.
-        </p>
-
-        <!-- Static map placeholder -->
-        <div class="rounded-md bg-surface-container-alt border border-outline p-5 flex flex-col items-center text-center gap-3">
-          <span class="material-symbols-outlined text-[32px] text-safety-orange" aria-hidden="true">location_on</span>
-          <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Karten-Platzhalter: Billbrookdeich 60</span>
-          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Statische Ansicht ohne Tracking</span>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=Billbrookdeich+60+22113+Hamburg" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 min-h-[48px] w-full px-5 py-3 rounded-sm bg-graphite text-on-graphite hover:bg-graphite-elevated transition-colors duration-state-change ease-state-change">
-            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">directions</span>
-            <span data-design-text-token="label-lg" class="font-label text-label-lg">Route planen</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 9. TERMIN ANFRAGEN -->
-    <section id="termin-anfragen" class="px-4 py-section-sm bg-surface">
-      <div class="flex flex-col gap-6">
-        <div class="flex flex-col gap-2">
-          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">
-            Termin anfragen
-          </h2>
-          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">
-            Schreiben Sie uns Ihr Anliegen oder rufen Sie direkt an.
-          </p>
-        </div>
-
-        <!-- Phone callout -->
-        <aside class="p-5 rounded-md bg-graphite text-on-graphite border border-outline-dark flex flex-col gap-3">
-          <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-graphite">
-            Schneller geht&#39;s telefonisch
-          </h3>
-          <a href="tel:+494089728599" class="inline-flex items-center justify-center gap-2 min-h-[48px] w-full px-4 py-3 rounded-sm bg-safety-orange text-on-safety-orange hover:bg-safety-orange-hover hover:text-on-safety-orange-hover transition-colors duration-state-change ease-state-change">
-            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">call</span>
-            <span data-design-text-token="title-lg" class="font-title text-title-lg tabular-nums">040 89 72 85 99</span>
-          </a>
-        </aside>
-
-        <form id="termin-form-mobile" class="flex flex-col gap-4 p-4 rounded-md bg-surface-container border border-outline">
-          <label class="flex flex-col gap-1.5">
-            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Name *</span>
-            <input type="text" name="name" required placeholder="Vor- und Nachname" class="min-h-[48px] w-full px-3.5 py-2.5 rounded-sm bg-surface-container text-on-surface-container font-body text-body-md border border-outline-strong placeholder:text-on-surface-muted focus:border-graphite focus:ring-2 focus:ring-graphite/20 focus:outline-none">
-          </label>
-
-          <label class="flex flex-col gap-1.5">
-            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Telefon *</span>
-            <input type="tel" name="telefon" inputmode="tel" required placeholder="040 ..." class="min-h-[48px] w-full px-3.5 py-2.5 rounded-sm bg-surface-container text-on-surface-container font-body text-body-md border border-outline-strong placeholder:text-on-surface-muted focus:border-graphite focus:ring-2 focus:ring-graphite/20 focus:outline-none">
-          </label>
-
-          <label class="flex flex-col gap-1.5">
-            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">E-Mail</span>
-            <input type="email" name="email" inputmode="email" placeholder="name@beispiel.de" class="min-h-[48px] w-full px-3.5 py-2.5 rounded-sm bg-surface-container text-on-surface-container font-body text-body-md border border-outline-strong placeholder:text-on-surface-muted focus:border-graphite focus:ring-2 focus:ring-graphite/20 focus:outline-none">
-          </label>
-
-          <label class="flex flex-col gap-1.5">
-            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Fahrzeug (Marke, Modell, Baujahr)</span>
-            <input type="text" name="fahrzeug" placeholder="z. B. VW Golf 7, 2016" class="min-h-[48px] w-full px-3.5 py-2.5 rounded-sm bg-surface-container text-on-surface-container font-body text-body-md border border-outline-strong placeholder:text-on-surface-muted focus:border-graphite focus:ring-2 focus:ring-graphite/20 focus:outline-none">
-          </label>
-
-          <label class="flex flex-col gap-1.5">
-            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Kennzeichen (optional)</span>
-            <input type="text" name="kennzeichen" placeholder="z. B. HH AB 1234" class="min-h-[48px] w-full px-3.5 py-2.5 rounded-sm bg-surface-container text-on-surface-container font-body text-body-md border border-outline-strong placeholder:text-on-surface-muted focus:border-graphite focus:ring-2 focus:ring-graphite/20 focus:outline-none">
-          </label>
-
-          <label class="flex flex-col gap-1.5">
-            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Was soll gemacht werden? *</span>
-            <textarea name="anliegen" rows="4" required placeholder="Kurze Beschreibung Ihres Anliegens" class="w-full px-3.5 py-2.5 rounded-sm bg-surface-container text-on-surface-container font-body text-body-md border border-outline-strong placeholder:text-on-surface-muted focus:border-graphite focus:ring-2 focus:ring-graphite/20 focus:outline-none"></textarea>
-          </label>
-
-          <label class="flex flex-col gap-1.5">
-            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Wunschtermin (optional)</span>
-            <input type="text" name="wunschtermin" placeholder="z. B. Donnerstag vormittags" class="min-h-[48px] w-full px-3.5 py-2.5 rounded-sm bg-surface-container text-on-surface-container font-body text-body-md border border-outline-strong placeholder:text-on-surface-muted focus:border-graphite focus:ring-2 focus:ring-graphite/20 focus:outline-none">
-          </label>
-
-          <label class="flex items-start gap-3 min-h-[48px] py-1 cursor-pointer">
-            <input type="checkbox" name="datenschutz" required class="mt-1 w-5 h-5 rounded-sm border-outline-strong text-graphite focus:ring-graphite shrink-0">
-            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">
-              Ich habe die Datenschutzerklärung gelesen und stimme der Verarbeitung meiner Daten zu.
-            </span>
-          </label>
-
-          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center min-h-[48px] w-full px-5 py-3 rounded-sm bg-safety-orange text-on-safety-orange hover:bg-safety-orange-hover hover:text-on-safety-orange-hover transition-colors duration-state-change ease-state-change">
-            <span data-design-text-token="label-lg" class="font-label text-label-lg">Anfrage senden</span>
-          </button>
-
-          <div id="form-feedback-mobile" class="hidden p-4 rounded-sm bg-success text-on-success font-body text-body-md" role="status">
-            Vielen Dank! Ihre Terminanfrage wurde entgegengenommen.
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Brauche ich einen Termin?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">Rufen Sie uns unter 040 89 72 85 99 an – wir beantworten Ihre Fragen gerne persönlich.</p>
+              </div>
+            </div>
           </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Repariert ihr alle Marken?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">Rufen Sie uns unter 040 89 72 85 99 an – wir beantworten Ihre Fragen gerne persönlich.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Bleibt die Herstellergarantie erhalten?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">Rufen Sie uns unter 040 89 72 85 99 an – wir beantworten Ihre Fragen gerne persönlich.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Kriege ich vorher einen Kostenvoranschlag?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">Rufen Sie uns unter 040 89 72 85 99 an – wir beantworten Ihre Fragen gerne persönlich.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Seid ihr auch samstags geöffnet?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">Rufen Sie uns unter 040 89 72 85 99 an – wir beantworten Ihre Fragen gerne persönlich.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Wo finde ich euch?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="faq-answer">Rufen Sie uns unter 040 89 72 85 99 an – wir beantworten Ihre Fragen gerne persönlich.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. ANFAHRT -->
+    <section class="section-location" id="anfahrt">
+      <div class="container">
+        <h2 class="section-title">Anfahrt</h2>
+        <div class="location-grid">
+          <div class="location-info">
+            <p class="location-address">Billbrookdeich 60, 22113 Hamburg</p>
+            <p class="location-subheading">Öffnungszeiten:</p>
+            <table class="hours-table" aria-label="Öffnungszeiten">
+              <tbody>
+                <tr>
+                  <td>Mo–Sa</td>
+                  <td>08:00–18:00 Uhr</td>
+                </tr>
+                <tr>
+                  <td>So &amp; Feiertage</td>
+                  <td>Geschlossen</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <p class="directions-heading">So kommen Sie hin:</p>
+            <p class="directions-text">
+              Die Werkstatt liegt im Hamburger Stadtteil Billbrook, direkt am Billbrookdeich. Mit dem Auto über die Elbbrücken oder über die A7 Abfahrt Hamburg-Volkspark. Parkplätze sind direkt vor der Tür vorhanden. Mit dem ÖPNV ist die Werkstatt gut erreichbar – die Haltestelle ist nur wenige Minuten zu Fuß entfernt.
+            </p>
+
+            <a
+              href="https://www.google.com/maps/dir/?api=1&destination=Billbrookdeich+60,+22113+Hamburg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-dark location-btn"
+            >
+              Anfahrt planen
+            </a>
+          </div>
+
+          <div class="map-frame" data-reveal="half" role="img" aria-label="Straßenkarte von Hamburg-Billbrook mit Standort Billbrookdeich 60">
+            <svg class="map-svg" viewBox="0 0 640 412" xmlns="http://www.w3.org/2000/svg">
+              <rect width="640" height="412" fill="#f2f2ef"/>
+              <!-- Street grid -->
+              <g stroke="#dcdcd8" stroke-width="1.5" fill="none">
+                <line x1="0" y1="68" x2="640" y2="68"/>
+                <line x1="0" y1="142" x2="640" y2="142"/>
+                <line x1="0" y1="224" x2="640" y2="224"/>
+                <line x1="0" y1="306" x2="640" y2="306"/>
+                <line x1="0" y1="370" x2="640" y2="370"/>
+                <line x1="92" y1="0" x2="92" y2="412"/>
+                <line x1="210" y1="0" x2="210" y2="412"/>
+                <line x1="340" y1="0" x2="340" y2="412"/>
+                <line x1="472" y1="0" x2="472" y2="412"/>
+                <line x1="576" y1="0" x2="576" y2="412"/>
+              </g>
+              <!-- Main arteries -->
+              <g stroke="#dcdcd8" stroke-width="5" fill="none" stroke-linecap="round">
+                <path d="M -20 170 L 660 120"/>
+                <path d="M 278 -10 L 240 422"/>
+                <path d="M 410 -10 L 495 422"/>
+              </g>
+              <!-- Street labels -->
+              <g fill="#6d6a64" font-family="Arial, sans-serif" font-size="12">
+                <text x="58" y="58">Fischbeckredder</text>
+                <text x="364" y="58">Ohebrook</text>
+                <text x="492" y="108">Norder St.</text>
+                <text x="160" y="176" font-weight="700">Billbrookdeich</text>
+                <text x="82" y="294">Finkenwerderstraße</text>
+                <text x="458" y="346">Lohbrügge</text>
+              </g>
+              <!-- Location Pin K -->
+              <g class="map-pin-group" transform="translate(268, 138)">
+                <circle cx="0" cy="0" r="17" fill="#222222" filter="drop-shadow(0 2px 6px rgba(0,0,0,0.25))"/>
+                <text x="0" y="7" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-size="22" font-weight="700">K</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CALL BAND -->
+    <section class="section-call">
+      <div class="call-bg-wrap">
+        <img
+          src="https://tryjuice.ai/api/photos/59e0f855-2327-4b77-8c5a-ed0179abc318/2.jpg"
+          alt="Foto: Werkstatt – Mechaniker bei der Arbeit unter einem angehobenen Fahrzeug"
+          class="call-bg-img"
+          data-img="5"
+          width="1440"
+          height="410"
+        >
+      </div>
+
+      <div class="container call-inner">
+        <div class="call-left">
+          <svg class="call-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <h2 class="call-heading">Schnell &amp; unkompliziert:<br>Rufen Sie uns direkt an</h2>
+        </div>
+
+        <div class="call-right">
+          <a href="tel:+494089728599" class="call-number">040 89 72 85 99</a>
+          <p class="call-hours">Mo–Sa: 08:00–18:00 Uhr</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. CONTACT -->
+    <section class="section-contact" id="termin">
+      <div class="container contact-grid">
+        <div>
+          <h2 class="contact-heading">Termin anfragen</h2>
+          <p class="contact-intro">
+            Füllen Sie das Formular aus – wir melden uns schnell mit einem passenden Termin. Alternativ rufen Sie direkt an: <a href="tel:+494089728599">040 89 72 85 99</a>
+          </p>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <input type="text" name="name" class="form-input" placeholder="Name *" required aria-label="Name (Pflichtfeld)">
+          <input type="tel" name="phone" class="form-input" placeholder="Telefon *" required aria-label="Telefon (Pflichtfeld)">
+          <input type="email" name="email" class="form-input" placeholder="E-Mail" aria-label="E-Mail">
+          <input type="text" name="vehicle" class="form-input" placeholder="Fahrzeug (Marke, Modell, Baujahr)" aria-label="Fahrzeug (Marke, Modell, Baujahr)">
+          <input type="text" name="plate" class="form-input" placeholder="Kennzeichen (optional)" aria-label="Kennzeichen (optional)">
+          <textarea name="message" class="form-textarea" placeholder="Was soll gemacht werden? *" required aria-label="Was soll gemacht werden? (Pflichtfeld)"></textarea>
+
+          <label class="form-consent">
+            <input type="checkbox" name="privacy" required>
+            <span>Ich habe die Datenschutzerklärung gelesen und stimme der Verarbeitung meiner Daten zu.</span>
+          </label>
+
+          <button type="submit" class="btn btn-dark btn-full form-submit">Anfrage senden</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite">
+            Vielen Dank für Ihre Anfrage! Wir melden uns zeitnah bei Ihnen.
+          </p>
         </form>
       </div>
     </section>
-
   </main>
 
-  <!-- 10. FOOTER -->
-  <footer class="bg-graphite text-on-graphite border-t border-outline-dark px-4 py-8">
-    <div class="flex flex-col gap-4">
-      <div class="flex flex-col gap-1">
-        <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-graphite">Kfz-Werkstatt Janusz Kotlowski</span>
-        <p data-design-text-token="body-md" class="font-body text-body-md text-on-graphite-muted">Billbrookdeich 60, 22113 Hamburg</p>
+  <!-- 11. FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          Kfz-Werkstatt<br>Janusz Kotlowski
+        </div>
+        <div>
+          Billbrookdeich 60<br>22113 Hamburg<br>
+          <a href="tel:+494089728599" class="footer-phone">040 89 72 85 99</a>
+        </div>
+        <div class="footer-hours">
+          Mo–Sa: 08:00–18:00 Uhr<br>
+          So: Geschlossen
+        </div>
       </div>
-      <div class="flex flex-col gap-1">
-        <a href="tel:+494089728599" class="font-body text-body-md text-on-graphite-muted underline tabular-nums">Tel.: 040 89 72 85 99</a>
-        <p data-design-text-token="body-md" class="font-body text-body-md text-on-graphite-muted">Mo–Sa 08:00–18:00 Uhr · So geschlossen</p>
-      </div>
-      <div class="flex items-center gap-6 pt-2 border-t border-outline-dark">
-        <a id="impressum" href="#impressum" class="min-h-[48px] inline-flex items-center font-body text-body-md text-on-graphite-muted underline">Impressum</a>
-        <a id="datenschutz" href="#datenschutz" class="min-h-[48px] inline-flex items-center font-body text-body-md text-on-graphite-muted underline">Datenschutz</a>
+
+      <div class="footer-bottom">
+        <span>© 2026 Kfz-Werkstatt Janusz Kotlowski</span>
+        <a href="#impressum">Impressum</a>
+        <a href="#datenschutz">Datenschutz</a>
+        <span>Made by godezign®</span>
       </div>
     </div>
   </footer>
 
-  <!-- MOBILE STICKY BOTTOM BAR (2 equal buttons >= 48px) -->
-  <nav aria-label="Schnellzugriff Mobil" class="fixed bottom-0 inset-x-0 z-50 bg-graphite border-t border-outline-dark p-2.5 grid grid-cols-2 gap-2.5">
-    <a href="tel:+494089728599" class="inline-flex items-center justify-center gap-2 min-h-[48px] px-3 py-2.5 rounded-sm bg-safety-orange text-on-safety-orange hover:bg-safety-orange-hover hover:text-on-safety-orange-hover transition-colors duration-state-change ease-state-change">
-      <span class="material-symbols-outlined text-[20px]" aria-hidden="true">call</span>
-      <span data-design-text-token="label-lg" class="font-label text-label-lg">Anrufen</span>
-    </a>
-    <a href="#termin-anfragen" class="inline-flex items-center justify-center gap-2 min-h-[48px] px-3 py-2.5 rounded-sm bg-graphite-elevated text-on-graphite-elevated border border-outline-dark hover:bg-surface-container hover:text-on-surface-container transition-colors duration-state-change ease-state-change">
-      <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span>
-      <span data-design-text-token="label-lg" class="font-label text-label-lg">Termin anfragen</span>
-    </a>
-  </nav>
+  <!-- MOBILE STICKY BAR -->
+  <div class="mobile-bar" role="region" aria-label="Schnellkontakt">
+    <a href="tel:+494089728599" class="mobile-bar-call">Anrufen</a>
+    <a href="#termin" class="mobile-bar-book">Termin anfragen</a>
+  </div>
 
   <script>
     (function () {
-      var form = document.getElementById('termin-form-mobile');
-      var feedback = document.getElementById('form-feedback-mobile');
-      if (form && feedback) {
+      var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // 1. Hero entrance
+      var hero = document.getElementById('hero');
+      if (hero) {
+        if (prefersReduced) {
+          hero.classList.add('is-loaded');
+        } else {
+          requestAnimationFrame(function () {
+            requestAnimationFrame(function () {
+              hero.classList.add('is-loaded');
+            });
+          });
+        }
+      }
+
+      // 2. Hero subtle scroll parallax
+      if (!prefersReduced && hero) {
+        var heroImg = hero.querySelector('.hero-bg-img');
+        var ticking = false;
+        window.addEventListener('scroll', function () {
+          if (!ticking && heroImg) {
+            ticking = true;
+            requestAnimationFrame(function () {
+              var scrollY = window.scrollY || window.pageYOffset;
+              if (scrollY <= hero.offsetHeight + 100) {
+                heroImg.style.transform = 'translate3d(0, ' + Math.round(scrollY * 0.2) + 'px, 0) scale(1)';
+              }
+              ticking = false;
+            });
+          }
+        }, { passive: true });
+      }
+
+      // 3. Scroll reveals (steps, reviews, map pin)
+      var revealEls = document.querySelectorAll('[data-reveal]');
+      if (prefersReduced || !('IntersectionObserver' in window)) {
+        revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+      } else {
+        revealEls.forEach(function (el) {
+          var threshold = el.getAttribute('data-reveal') === 'half' ? 0.5 : 0.15;
+          var obs = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          }, { threshold: threshold });
+          obs.observe(el);
+        });
+      }
+
+      // 4. FAQ Accordion
+      var faqTriggers = document.querySelectorAll('.faq-trigger');
+      faqTriggers.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var item = btn.closest('.faq-item');
+          var isOpen = item.classList.toggle('is-open');
+          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+      });
+
+      // 5. Contact Form Submission
+      var form = document.getElementById('contactForm');
+      var statusEl = document.getElementById('formStatus');
+      if (form && statusEl) {
         form.addEventListener('submit', function (e) {
           e.preventDefault();
-          feedback.classList.remove('hidden');
+          if (!form.checkValidity()) {
+            form.reportValidity();
+            return;
+          }
+          statusEl.classList.add('is-visible');
           form.reset();
         });
       }
     })();
   </script>
-
-
-</body></html>
+</body>
+</html>

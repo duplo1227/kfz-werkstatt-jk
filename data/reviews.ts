@@ -1,33 +1,38 @@
 // ─────────────────────────────────────────────────────────────────────────────
-// Reviews shown on the homepage.
-// These are PLACEHOLDERS. Replace them with real Google reviews (with the
-// reviewer's permission) and then set `isExample` to false on each entry –
-// the label switches from "Beispielbewertung" to "Google-Bewertung".
+// Reviews shown on the homepage – the ONLY place review content lives.
+//
+// These are EXAMPLE reviews from the design, not real customer reviews.
+// Replace them with real Google reviews (with the reviewer's permission), then
+// set `isExample: false`. Cards show the reviewer's initial (no photos).
 // ─────────────────────────────────────────────────────────────────────────────
 export interface Review {
-  author: string // e.g. initials "M. K."
+  name: string
   rating: 1 | 2 | 3 | 4 | 5
+  title: string
   text: string
   isExample: boolean
 }
 
 export const reviews: Review[] = [
   {
-    author: 'M. K.',
+    name: 'Michael B.',
     rating: 5,
-    text: '[Platzhalter für echte Google-Bewertung #1: Hier wird eine verifizierte Kundenrezension aus Google Maps eingefügt.]',
+    title: 'Schnelle Reparatur zum fairen Preis',
+    text: 'Sehr zufrieden mit der Werkstatt. Faire Preise, schnelle Arbeit und eine ehrliche Beratung. Kann ich nur weiterempfehlen.',
     isExample: true,
   },
   {
-    author: 'S. B.',
+    name: 'Sandra K.',
     rating: 5,
-    text: '[Platzhalter für echte Google-Bewertung #2: Hier wird eine verifizierte Kundenrezension aus Google Maps eingefügt.]',
+    title: 'Ehrlich und kompetent',
+    text: 'Ich wurde gut informiert und habe genau verstanden, was gemacht werden musste. Das gibt Sicherheit.',
     isExample: true,
   },
   {
-    author: 'T. H.',
-    rating: 4,
-    text: '[Platzhalter für echte Google-Bewertung #3: Hier wird eine verifizierte Kundenrezension aus Google Maps eingefügt.]',
+    name: 'Thomas R.',
+    rating: 5,
+    title: 'Termin wurde eingehalten',
+    text: 'Pünktlich, freundlich und kompetent. Mein Auto wurde wie vereinbart repariert. Sehr zu empfehlen.',
     isExample: true,
   },
 ]

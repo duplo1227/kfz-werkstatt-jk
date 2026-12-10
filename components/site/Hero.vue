@@ -1,52 +1,80 @@
 <script setup lang="ts">
 import { business } from '~/data/business'
+import { googleRating } from '~/data/rating'
+
+const showRating = googleRating.rating !== null && googleRating.reviewCount !== null
+const ratingText = showRating ? googleRating.rating!.toLocaleString('de-DE', { minimumFractionDigits: 1 }) : ''
+
+// Hero image: explicit widths up to the real source width (1536px) – no fake larger candidates,
+// so the browser always gets (and reports) the true resolution. Served as WebP by @nuxt/image (IPX).
+const img = useImage()
+const heroSrc = '/images/hero-werkstatt.jpg' // DEMO image – replace
+const heroWidths = [640, 960, 1280, 1536]
+const heroSrcset = heroWidths.map(w => `${img(heroSrc, { width: w, format: 'webp' })} ${w}w`).join(', ')
+const heroFallback = img(heroSrc, { width: 1536, format: 'webp' })
+useHead({
+  link: [{ rel: 'preload', as: 'image', imagesrcset: heroSrcset, imagesizes: '100vw', fetchpriority: 'high' }],
+})
+const lines = ['Ihre Kfz-', 'Werkstatt in', 'Hamburg-', 'Billbrook']
+const checks = ['Mo–Sa: 08:00–18:00 Uhr', 'Billbrookdeich 60, Hamburg', 'Alle Marken · Freie Werkstatt']
 </script>
 
 <template>
-  <!-- 2. HERO (stacked on mobile, split layout on desktop, dark graphite) -->
-  <section class="bg-graphite text-on-graphite px-4 py-8 lg:px-0 lg:py-section-lg border-b border-outline-dark">
-    <div class="flex flex-col gap-5 lg:max-w-[1200px] lg:mx-auto lg:px-6 lg:grid lg:grid-cols-12 lg:gap-10 lg:items-center">
-      <div class="flex flex-col gap-5 lg:col-span-7 lg:gap-6">
-        <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-graphite text-balance">
-          Ihre Kfz-Werkstatt in Hamburg-Billbrook
-        </h1>
-        <p class="font-body text-body-md lg:text-body-lg text-on-graphite-muted lg:max-w-prose text-pretty">
-          Inspektion, Reparatur und Wartung für alle Marken – ehrlich, schnell und zu fairen Preisen. Montag bis Samstag für Sie da.
-        </p>
+  <!-- 2. HERO -->
+  <section id="hero" class="hero">
+    <div class="hero-bg-wrap">
+      <!-- DEMO image – replace. TODO: workshop photo ≥ 2400px wide needed (current demo photo is upscaled; the dark gradient in main.css hides that) -->
+      <img
+        :src="heroFallback"
+        :srcset="heroSrcset"
+        sizes="100vw"
+        alt="Fahrzeug auf einer Zwei-Säulen-Hebebühne in der Kfz-Werkstatt"
+        class="hero-bg-img"
+        width="1536"
+        height="672"
+        loading="eager"
+        fetchpriority="high"
+        decoding="async"
+      >
+    </div>
 
-        <div class="flex flex-col gap-3 lg:flex-row lg:flex-wrap lg:items-center lg:gap-4 lg:pt-2">
-          <a
-            :href="business.phoneHref"
-            class="inline-flex items-center justify-center gap-2 min-h-[48px] w-full lg:w-auto px-5 lg:px-6 py-3 rounded-sm bg-safety-orange text-on-safety-orange hover:bg-safety-orange-hover hover:text-on-safety-orange-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange transition-colors duration-state-change ease-state-change"
-          >
-            <AppIcon name="call" class="text-[20px]" />
-            <span class="font-label text-label-lg">Jetzt anrufen</span>
-          </a>
-          <a
-            href="#termin-anfragen"
-            class="inline-flex items-center justify-center gap-2 min-h-[48px] w-full lg:w-auto px-5 lg:px-6 py-3 rounded-sm bg-graphite-elevated text-on-graphite-elevated border border-outline-dark hover:bg-surface-container hover:text-on-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-safety-orange transition-colors duration-state-change ease-state-change"
-          >
-            <span class="font-label text-label-lg">Termin anfragen</span>
-          </a>
+    <div class="container">
+      <div class="hero-block">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <span v-for="line in lines" :key="line" class="hero-line-mask"><span class="hero-line">{{ line }}</span></span>
+          </h1>
+          <p class="hero-subline">
+            Inspektion, Reparatur und Wartung für alle Marken – ehrlich, schnell und zu fairen Preisen. Montag bis Samstag für Sie da.
+          </p>
+          <div class="hero-actions">
+            <a :href="business.phoneHref" class="btn btn-white">Jetzt anrufen</a>
+            <a href="#termin" class="btn btn-outline-white">Termin anfragen</a>
+          </div>
+          <!-- Rating from data/rating.ts – TODO: take real values from Google Business Profile.
+               While rating/reviewCount are null only the opening hours are shown. -->
+          <p class="hero-trust">
+            <template v-if="showRating">★ {{ ratingText }} bei Google · über {{ googleRating.reviewCount }} Bewertungen · </template>Mo–Sa 8–18 Uhr
+          </p>
         </div>
 
-        <p class="font-label text-label-md text-on-graphite pt-2 border-t border-outline-dark flex items-start lg:items-center gap-2">
-          <span class="text-safety-orange shrink-0" aria-hidden="true">★</span>
-          <span>{{ business.rating }} bei Google · {{ business.reviewCount }} Bewertungen · Mo–Sa 8–18 Uhr</span>
-        </p>
-      </div>
-
-      <!-- DEMO image – replace: Werkstattfoto (Hebebühne, Werkzeugwand, Arbeitsbereich).
-           Swap this placeholder for <NuxtImg src="/images/werkstatt.jpg" width="800" height="600" alt="…" class="aspect-[16/10] lg:aspect-[4/3] w-full object-cover rounded-md" /> -->
-      <div class="lg:col-span-5">
-        <div class="aspect-[16/10] lg:aspect-[4/3] w-full rounded-md bg-graphite-elevated border border-outline-dark flex flex-col items-center justify-center gap-2 lg:gap-3 p-4 lg:p-6 text-center">
-          <AppIcon name="photo_camera" class="text-[32px] lg:text-[40px] text-on-graphite-muted" />
-          <span class="font-body text-title-md text-on-graphite">Foto: Werkstatt</span>
-          <span class="font-body text-body-md text-on-graphite-muted lg:max-w-xs">
-            <span class="lg:hidden">Hebebühne &amp; Arbeitsbereich am Billbrookdeich 60</span>
-            <span class="hidden lg:inline">Platzhalter für reales Werkstattfoto (Hebebühne, Werkzeugwand und Arbeitsbereich am Billbrookdeich 60).</span>
-          </span>
-        </div>
+        <aside class="hero-card" aria-label="Direktkontakt und Termin">
+          <p class="hero-card-label">Termin anfragen</p>
+          <p class="hero-card-text">
+            Schnell &amp; unkompliziert: Rufen Sie direkt an oder nutzen Sie das Kontaktformular unten auf der Seite. Wir melden uns zeitnah mit einem Termin.
+          </p>
+          <a :href="business.phoneHref" class="hero-card-phone">{{ business.phoneDisplay }}</a>
+          <ul class="hero-card-list">
+            <li v-for="c in checks" :key="c">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <polyline points="9 12 11 14 15 10" />
+              </svg>
+              <span>{{ c }}</span>
+            </li>
+          </ul>
+          <a href="#termin" class="btn btn-dark btn-full hero-card-btn">Termin anfragen</a>
+        </aside>
       </div>
     </div>
   </section>

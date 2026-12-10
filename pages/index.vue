@@ -16,8 +16,10 @@ useSeoMeta({
   ogTitle: title,
   ogDescription: description,
   ogUrl: `${siteUrl}/`,
-  // ogImage: `${siteUrl}/og-image.jpg`, // TODO: add a 1200×630 photo once real images exist
-  twitterCard: 'summary',
+  ogImage: `${siteUrl}/images/hero-werkstatt.jpg`, // DEMO image – replace with a real 1200×630 photo
+  ogImageWidth: 1536,
+  ogImageHeight: 672,
+  twitterCard: 'summary_large_image',
 })
 
 const autoRepair = {
@@ -44,6 +46,7 @@ const autoRepair = {
   }],
   'areaServed': business.areaServed.map(name => ({ '@type': 'Place', name })),
   'hasMap': business.googleMapsProfile,
+  'image': `${siteUrl}/images/hero-werkstatt.jpg`,
 }
 
 const faqPage = {
@@ -74,6 +77,7 @@ useHead({
     <SiteReviews />
     <SiteFaq />
     <SiteLocation />
+    <SiteCallBand />
     <SiteContactForm />
   </div>
 </template>

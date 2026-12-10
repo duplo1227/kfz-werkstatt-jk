@@ -3,6 +3,9 @@
 One-page site for a car repair shop in Hamburg-Billbrook, plus `/impressum` and `/datenschutz`.
 Nuxt 3, TypeScript, Vue SFCs. The design comes from `design.md`; the requirements are in `prompt.md`.
 
+The design's CSS is used unchanged in `assets/css/main.css`. Every change that `prompt.md` required
+is marked there with `CHANGED:`.
+
 ## Setup
 
 Requires Node.js 20 or newer.
@@ -54,6 +57,9 @@ prerendered pages (canonical, OG, sitemap, JSON-LD). Set it **before** `npm run 
 
 ## Contact form (`server/api/contact.post.ts`)
 
+**Demo mode is on:** `DEMO_MODE = true` in `components/site/ContactForm.vue` shows the success message
+without sending anything. To send real emails, set it to `false` and configure SMTP in `.env`.
+
 - Required: name, phone, message and privacy consent. Email is optional but must be valid if given.
 - Honeypot field `website`: if it's filled in, the server returns "success" without sending anything.
 - Rate limit: 5 requests per IP per 15 minutes, held in memory (`server/utils/rateLimit.ts`).
@@ -68,39 +74,52 @@ prerendered pages (canonical, OG, sitemap, JSON-LD). Set it **before** `npm run 
 | Services | `data/services.ts` |
 | FAQ (accordion **and** FAQPage JSON-LD) | `data/faq.ts` |
 | Reviews: replace with real Google reviews, set `isExample: false` | `data/reviews.ts` |
+| Google rating line in the hero (`null` hides it) | `data/rating.ts` |
+| Service descriptions and "ab … €" prices (`null` hides the price) | `data/services.ts` |
 | Impressum / Datenschutz: fill every `[AUSFÜLLEN]` | `pages/impressum.vue`, `pages/datenschutz.vue` |
 | Favicon placeholder | `public/favicon.svg` |
-| Design tokens (colors, type scale, spacing) | `tailwind.config.ts` |
+| Colours, spacing and all other styles | `assets/css/main.css` (CSS variables at the top) |
 
 ### Photos
 
-The design ships with **photo placeholders** (grey boxes), not demo images. Each one is marked
-`<!-- DEMO image – replace -->` in `components/site/Hero.vue`, `Benefits.vue` and `Location.vue`.
-To add a real photo, put it in `public/images/` and replace the placeholder box with
-`<NuxtImg src="/images/….jpg" width="…" height="…" alt="…" loading="lazy" />`. `@nuxt/image` is
-already set up and serves AVIF/WebP. Leave out `loading="lazy"` on the hero photo, which is above the fold.
-Once a photo exists, also add `ogImage` in `pages/index.vue`.
+The demo photos from the design were downloaded to `public/images/`. Each place that uses one is marked
+`<!-- DEMO image – replace -->` (Hero, FAQ, CallBand). To replace a photo, overwrite the
+file with a real photo of similar proportions and keep the same file name:
 
-### Icons
+| File | Used in | Shape |
+| --- | --- | --- |
+| `hero-werkstatt.jpg` | Hero background, Open Graph image | wide, about 1536×672 |
+| `faq-hebebuehne.jpg` | FAQ background | wide, about 1536×736 |
+| `call-werkstatt.jpg` | Call band background | very wide, about 1536×437 |
 
-Icons are inline SVGs taken from Material Symbols (`utils/icons.ts`), so there are no requests to Google.
-To add one, put it in the map in `scripts/build-icons.mjs` and run `npm run icons`.
+`@nuxt/image` serves resized WebP versions automatically. The hero's srcset lists 640/960/1280/1536px
+(`components/site/Hero.vue`): when a bigger photo arrives (≥ 2400px wide), add 1920 and 2400 there. For social sharing, a dedicated 1200×630 photo
+is better; change `ogImage` in `pages/index.vue` when you have one.
+
+### Animations
+
+Kept deliberately minimal: a single 300ms opacity fade for the steps and reviews, once, only for blocks
+that start below the screen (`composables/useReveal.ts`), plus the FAQ accordion. There is no parallax and
+no movement. Everything is visible without JavaScript, and with reduced motion nothing animates at all.
 
 ## Privacy and GDPR
 
-- Fonts (Barlow Condensed, Inter) are self-hosted through `@fontsource`, with no requests to `fonts.googleapis.com`.
+- Barlow Condensed is self-hosted through `@fontsource`, with no requests to `fonts.googleapis.com`.
+  All other text uses system fonts (Arial, Georgia), as in the design.
 - No cookies, tracking or third-party embeds. Google Maps is a plain link, not an embed, so no cookie banner is needed.
 
 ## Structure
 
 ```
 app.vue, layouts/default.vue      header, footer, mobile sticky bar on every page
+assets/css/main.css               the design's CSS (+ marked changes, legal page styles)
 pages/index.vue                   homepage + SEO meta + AutoRepair & FAQPage JSON-LD
 pages/impressum.vue, datenschutz.vue
 components/site/*.vue             Header, Hero, Services, Benefits, Steps, Reviews, Faq,
                                   Location, CallBand, ContactForm, Footer, MobileBar
-components/AppIcon.vue, LegalPage.vue
-composables/useHomeLink.ts        "#anchor" on / and "/#anchor" on subpages
+components/LegalPage.vue
+composables/                      useReveal, useReducedMotion, useHomeLink
+public/images/                    demo photos (replace)
 data/*.ts                         content
 server/api/contact.post.ts        form endpoint
 server/routes/sitemap.xml.ts, robots.txt.ts
